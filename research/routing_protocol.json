@@ -1,0 +1,41 @@
+{
+  "run_id": "routing_v1_20261127",
+  "engine_url": "https://valhalla1.openstreetmap.de/route",
+  "status_url": "https://valhalla1.openstreetmap.de/status",
+  "profile": "auto",
+  "vehicle": "car",
+  "alternates": 2,
+  "max_snap_m": 50,
+  "request_interval_seconds": 2,
+  "timeout_seconds": 25,
+  "candidate_policy": "same union of base, red-avoid and red-plus-amber-avoid queries for every ranking; exact geometry deduplication; reject red intersection including snap connectors",
+  "layouts": ["dry", "amber_midpoint", "red_midpoint_amber_downstream", "overlapping_amber"],
+  "layout_definition": {"amber_midpoint": "baseline geometry fraction0.5 radius60m", "red_midpoint_amber_downstream": "red at fraction0.5 radius45m; amber at fraction0.7 radius80m", "overlapping_amber": "amber at fraction0.45/0.46 radius90m; additionally red at requested origin radius30m only for evaluation OD11/OD12"},
+  "zone_source": "synthetic geometry constructed by a predeclared rule; not observed inundation",
+  "policies": ["first_safe", "fastest", "min_exposure", "v3", "budget60", "budget120"],
+  "proximity_cap_m": 50,
+  "v3_eta_tolerance_s": 60,
+  "budget_reference": "fastest hard-safe candidate from the same frozen pool; not unconstrained baseline",
+  "dev_selection": "choose budget60 or budget120 by minimum mean amber exposure on eligible development cases, tie lower mean ETA then budget60; freeze before summarizing evaluation cases",
+  "endpoint_order": "longitude, latitude",
+  "development_od": [
+    {"id":"DEV01","start":[105.761,20.973],"end":[105.814,21.004]},
+    {"id":"DEV02","start":[105.787,20.965],"end":[105.778,21.023]},
+    {"id":"DEV03","start":[105.759,20.984],"end":[105.806,20.982]}
+  ],
+  "evaluation_od": [
+    {"id":"OD01","start":[105.748,20.957],"end":[105.787,20.980]},
+    {"id":"OD02","start":[105.762,20.959],"end":[105.777,20.978]},
+    {"id":"OD03","start":[105.768,20.962],"end":[105.779,20.972]},
+    {"id":"OD04","start":[105.753,20.978],"end":[105.787,20.980]},
+    {"id":"OD05","start":[105.764,20.975],"end":[105.801,20.981]},
+    {"id":"OD06","start":[105.755,20.963],"end":[105.783,20.968]},
+    {"id":"OD07","start":[105.756,20.983],"end":[105.820,21.002]},
+    {"id":"OD08","start":[105.745,20.955],"end":[105.835,20.985]},
+    {"id":"OD09","start":[105.791,20.983],"end":[105.765,20.974]},
+    {"id":"OD10","start":[105.789,20.981],"end":[105.750,20.979]},
+    {"id":"OD11","start":[105.769,20.964],"end":[105.785,21.006]},
+    {"id":"OD12","start":[105.779,20.972],"end":[105.798,20.993]}
+  ],
+  "limitations": ["Selected Hanoi corridors, not a random road sample", "Router ETA is estimated, not measured travel time", "Candidate-limited comparison, not globally optimal routing", "Geometry interpolation fraction uses stored baseline geometry; metric radii and lengths use WGS84 projection/geodesics"]
+}

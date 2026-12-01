@@ -1,0 +1,4 @@
+﻿cohort,policy,all_cases,invalid_baseline_snap_cases,endpoint_blocked_after_valid_snap,valid_nonblocked_cases,red_affected_valid_nonblocked,avoided_red_affected,avoidance_rate_valid_affected,amber_affected_valid_nonblocked,zero_amber_on_amber_affected,mean_exposure_m_amber_affected,mean_extra_s_amber_affected,max_extra_s_any_selected
+evaluation,budget120,48,8,1,39,10,10,1.0,29,22,42.658620689655166,23.706793103448284,100.45800000000008
+evaluation,fastest,48,8,1,39,10,10,1.0,29,8,126.3344827586207,0.0,0.0
+evaluation,min_exposure,48,8,1,39,10,10,1.0,29,28,0.23793103448275862,93.2204827586207,423.087

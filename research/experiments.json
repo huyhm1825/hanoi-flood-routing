@@ -1,0 +1,16 @@
+{
+  "experiment_id": "forecast_v1_20261127",
+  "seed": 20261127,
+  "threads": 4,
+  "selection": "minimum validation bMAE; tie by candidate_id; no refit on validation",
+  "postprocess": "clip predictions to nonnegative cm for every model",
+  "baselines": ["persistence", "linear10"],
+  "linear10": "depth_now + 10 * rate10",
+  "rf_common": {"n_estimators": 150, "min_samples_leaf": 5, "max_features": 1.0, "bootstrap": true, "max_samples": 0.7},
+  "rf_grid": [{"max_depth": 8}, {"max_depth": 12}],
+  "xgb_common": {"n_estimators": 250, "learning_rate": 0.05, "subsample": 1.0, "colsample_bytree": 1.0, "min_child_weight": 5, "reg_lambda": 1.0, "tree_method": "hist", "device": "cpu"},
+  "xgb_grid": [{"max_depth": 3}, {"max_depth": 5}],
+  "ablation": {"anchor": "xgb_l2_d3", "one_factor_variants": ["loss_l1", "delta_target", "wet_weight_5", "history_only_6"], "bootstrap_clusters": "deployment_UTC_day", "bootstrap_repetitions": 1000},
+  "classification": {"objective": "binary:logistic", "max_depth": 3, "n_estimators": 250, "learning_rate": 0.05, "scale_pos_weight": 1.0, "probability_threshold_grid": [0.05,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,0.95], "threshold_selection": "maximum validation CSI; tie higher recall then higher threshold", "features": "same17; no additional tide/time features in this controlled comparison", "hybrid_rule": "(regression_cm >= 10) OR (classifier_probability >= validation_selected_threshold)", "hybrid_threshold_selection": "separate validation CSI sweep with regression fixed; test never used"},
+  "events": {"definition": "consecutive positive processed bins on valid target coverage; no bridging gaps", "step_minutes": 5, "max_early_minutes": 10, "lead_time": "onset_bin_end - first_alarm_decision_time; positive=early, zero=at_onset, negative=late", "censoring": "onset unknown if preceding target bin missing; report but exclude from onset lead denominator", "false_alarm_episode": "consecutive flagged decisions whose own target is negative; gaps split episodes", "coverage": "N valid decisions * 5 / 1440 deployment-days, not wall-clock span"}
+}

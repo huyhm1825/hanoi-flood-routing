@@ -1,0 +1,1089 @@
+{
+  "cases": 60,
+  "comparisons": 180,
+  "runtime_checks": 141,
+  "all_passed": true,
+  "results": [
+    {
+      "case_id": "DEV01_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV01_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV01_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV01_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV01_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV01_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV01_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV01_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV01_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV01_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV01_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV01_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV02_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "DEV02_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "DEV02_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "DEV02_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "DEV02_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "DEV02_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "DEV02_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "DEV02_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "DEV02_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "DEV02_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "DEV02_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "DEV02_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "DEV03_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV03_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV03_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV03_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV03_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV03_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV03_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV03_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV03_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV03_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV03_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "DEV03_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD01_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD01_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD01_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD01_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD01_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD01_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD01_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD01_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD01_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD01_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD01_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD01_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD02_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD02_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD02_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD02_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD02_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD02_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD02_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD02_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD02_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD02_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD02_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD02_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD03_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD03_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD03_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD03_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD03_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD03_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD03_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD03_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD03_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD03_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD03_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD03_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD04_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD04_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD04_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD04_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD04_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD04_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD04_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD04_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD04_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD04_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD04_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD04_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD05_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD05_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD05_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD05_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD05_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD05_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD05_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD05_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD05_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD05_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD05_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD05_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD06_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD06_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD06_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD06_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD06_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD06_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD06_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD06_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD06_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD06_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD06_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD06_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD07_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD07_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD07_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD07_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD07_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD07_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD07_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD07_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD07_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD07_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD07_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD07_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD08_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD08_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD08_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD08_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD08_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD08_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD08_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD08_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD08_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD08_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD08_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD08_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD09_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD09_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD09_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD09_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD09_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD09_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD09_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD09_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD09_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD09_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD09_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD09_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD10_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD10_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD10_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD10_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD10_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD10_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD10_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD10_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD10_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD10_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD10_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD10_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD11_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD11_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD11_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD11_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD11_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD11_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD11_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD11_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD11_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD11_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD11_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD11_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD12_dry",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD12_dry",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD12_dry",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD12_amber_midpoint",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD12_amber_midpoint",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD12_amber_midpoint",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD12_red_midpoint_amber_downstream",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD12_red_midpoint_amber_downstream",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD12_red_midpoint_amber_downstream",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": true
+    },
+    {
+      "case_id": "OD12_overlapping_amber",
+      "policy": "fastest",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD12_overlapping_amber",
+      "policy": "min_exposure",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    },
+    {
+      "case_id": "OD12_overlapping_amber",
+      "policy": "budget",
+      "selection_matches": true,
+      "runtime_geometry_checked": false
+    }
+  ],
+  "scope": "Frozen-case regression verification, not an independent new performance benchmark; candidate generation unchanged."
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "bundle_id": "pluvial-base17-20261129",
+  "features": [
+    "depth_now",
+    "depth_lag5",
+    "depth_lag10",
+    "depth_lag15",
+    "depth_lag20",
+    "depth_lag25",
+    "rate5",
+    "rate10",
+    "rate15",
+    "rate20",
+    "rate25",
+    "accel5",
+    "mean30",
+    "std30",
+    "min30",
+    "max30",
+    "range30"
+  ],
+  "unit": "cm",
+  "bin_minutes": 5,
+  "history_bins": 6,
+  "target": "any_final_processed_bin_ge_10cm_at_5min_checkpoints_within_horizon",
+  "threshold_cm": 10,
+  "horizons_minutes": [
+    10,
+    15,
+    30
+  ],
+  "roles": {
+    "10": "primary",
+    "15": "comparison",
+    "30": "research"
+  },
+  "score_thresholds": {
+    "10": 0.8,
+    "15": 0.8,
+    "30": 0.9
+  },
+  "score_calibration": "not_calibrated",
+  "runtime_scope": "research_only",
+  "source": "NYC FloodNet; not Hanoi validation",
+  "feature_selection": "base17 retained after raw-feature ablation; validation only, test previously seen",
+  "latest_raw_role": "eligibility and sample-age display; not an input feature in the retained model",
+  "metrics10_seen_test": {
+    "eligible_onsets": 133,
+    "detected_onsets": 31,
+    "missed_onsets": 102,
+    "tp": 38,
+    "fp": 266,
+    "fn": 153
+  },
+  "files": {
+    "examples.json": "f457f911f7766f4a43dfd7b4d524084225ebef1fa55202c82d7a8b6bbc31ed5f",
+    "h10.ubj": "e474910b7769e7530371a28bdbc7b91b88f04921c57f36576c4085fc199710da",
+    "h15.ubj": "e745e466531af3395446cc05521b13e1c8c02870102e4cdff36c6fe0033dc781",
+    "h30.ubj": "e9286fb8bc4b9c23e3ce68aa029a35cd8af7956c37e7dc3ecf1073b784f3f10a",
+    "route_cases.json": "338660d9c5cb25140c1eca9cc640191f1e1e52ca9d0bbdc046a0c5f0943e3234"
+  }
+}

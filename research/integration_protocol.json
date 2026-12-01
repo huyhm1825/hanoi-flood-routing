@@ -1,0 +1,20 @@
+{
+  "id": "integration_v1_20261127",
+  "locked_before_forecast_test_results": true,
+  "mapping": "NYC depth traces assigned to synthetic red-circle locations on Hanoi road geometry; controlled combined simulation, never Hanoi sensor validation",
+  "routing_cases": ["OD01_red_midpoint_amber_downstream", "OD04_red_midpoint_amber_downstream", "OD07_red_midpoint_amber_downstream"],
+  "geometry": "use the red midpoint circle only; ignore the amber layout during this integration study; same frozen candidates for every alert policy",
+  "deployment_selection": "top three by number of training windows among deployments with nonempty confirmatory test coverage; break ties lexicographically; exclude V3 legacy_test deployments; never use test errors or flood counts for selection",
+  "decisions": "all valid test decisions for the selected deployments, including dry periods and false alarms; no successful-case search",
+  "decision_policies": ["sensor_only", "regression_plus_sensor", "hybrid_plus_sensor"],
+  "sensor_rule": "current raw median >=10cm",
+  "regression_rule": "sensor_rule OR selected validation regressor >=10cm",
+  "hybrid_rule": "sensor_rule OR regression >=10cm OR classifier score >=locked hybrid validation threshold",
+  "route_rule": "if alert choose fastest candidate avoiding red including snap connectors; otherwise choose fastest candidate in the same pool without hazard exclusion; no candidate means explicit refusal",
+  "ground_truth_1": "horizon-snapshot stress test: processed final observation in (t+5,t+10] determines whether the synthetic circle is flooded; score unsafe exposure, needless detour and refusal; do not call this observed physical arrival safety",
+  "ground_truth_2": "optional passage-time sensitivity: constant speed over geodesic route length estimates circle-entry time; use first 5-minute reference-bin end at or after that time, only with valid coverage; report coarse 5-minute timing and unknown outcomes separately",
+  "outcomes": ["hazard exposure avoided", "hazard exposure missed", "needless detour under dry reference", "explicit route refusal", "route changes at consecutive 5-minute decisions", "extra estimated travel time"],
+  "switch_policy": "count changes only within the same mapped deployment/OD and consecutive valid 5-minute decisions; gaps reset continuity",
+  "reference_unit": "10cm is this research classifier threshold, not a universal vehicle safety limit",
+  "limitations": ["Point depth does not establish road flood extent", "Static routing candidates do not model a dynamically flooded road network", "NYC and Hanoi have different road/hydrologic context", "Offline processed labels may use future-aware filtering", "Passage-time sensitivity is a coarse simulation, not a field travel experiment"]
+}

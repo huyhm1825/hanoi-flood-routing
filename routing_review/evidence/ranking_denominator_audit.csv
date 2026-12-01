@@ -1,0 +1,13 @@
+cohort,policy,all_cases,invalid_baseline_snap_cases,endpoint_blocked_after_valid_snap,valid_nonblocked_cases,red_affected_valid_nonblocked,avoided_red_affected,avoidance_rate_valid_affected,amber_affected_valid_nonblocked,zero_amber_on_amber_affected,mean_exposure_m_amber_affected,mean_extra_s_amber_affected,max_extra_s_any_selected
+development,budget120,12,4,0,8,2,2,1.0,6,6,0.0,28.449666666666644,85.34899999999993
+development,budget60,12,4,0,8,2,2,1.0,6,4,63.083333333333336,0.0,0.0
+development,fastest,12,4,0,8,2,2,1.0,6,4,63.083333333333336,0.0,0.0
+development,first_safe,12,4,0,8,2,2,1.0,6,2,126.16666666666667,23.367000000000036,70.10100000000011
+development,min_exposure,12,4,0,8,2,2,1.0,6,6,0.0,28.449666666666644,85.34899999999993
+development,v3,12,4,0,8,2,2,1.0,6,6,0.0,28.449666666666644,85.34899999999993
+evaluation,budget120,48,8,1,39,10,10,1.0,29,22,42.658620689655166,23.706793103448284,100.45800000000008
+evaluation,budget60,48,8,1,39,10,10,1.0,29,16,77.76206896551724,7.684827586206901,52.79500000000007
+evaluation,fastest,48,8,1,39,10,10,1.0,29,8,126.3344827586207,0.0,0.0
+evaluation,first_safe,48,8,1,39,10,10,1.0,29,8,127.72413793103448,8.034034482758615,58.441999999999894
+evaluation,min_exposure,48,8,1,39,10,10,1.0,29,28,0.23793103448275862,93.2204827586207,423.087
+evaluation,v3,48,8,1,39,10,10,1.0,29,28,0.23793103448275862,94.40937931034483,423.087

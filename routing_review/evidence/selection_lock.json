@@ -1,0 +1,11 @@
+{
+  "selected_budget_policy": "budget120",
+  "selected_on": "development only",
+  "case_manifest_sha256": "977fe4b0474b376ce186424efd867dabc28494c2cd91572d13dcc64512730754",
+  "lock": {
+    "protocol_sha256": "0a1f8c950229279517d1c4af0a61bb3baf3ab416e818887c8dea4d1e0f6d27cc",
+    "code_sha256": "f7b27278083cdea0010b506e7398f6cc30a1e789779db46f4d482e6f0da33e0e",
+    "metrics_sha256": "dd8f23541c500a5aa7d43e4e278c0d21acf79f9e7db948a1003d792260b54061",
+    "backend_routing_sha256": "a9618d05e41ca3a03e4e3bb3075cf1c80d4be2911147c00341094f6a6f12fd3d"
+  }
+}

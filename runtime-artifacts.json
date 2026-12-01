@@ -1,0 +1,17 @@
+{
+  "demo/forecast-replay-local.json": "e123165e155b2eb16183f9867867e4f2b641a5b31c85affb2d8b2d6238696365",
+  "demo/points.json": "45360383ad21ae5cd656967294783183956291306e8c43d3638afa208bc1c3c8",
+  "demo/real_hardware_logs.csv": "f9e7c9ebe5a4e6f61f7b1327ad567247ba57c4bc37ee5904eca7c969a9801351",
+  "research_revision/output/floodnet_v1/model_bundle_v1/classifier.joblib": "24cbaf6d7ab0b72d306b566b42b9783222ce1ce2e4fbabf365f71f6b4439ee57",
+  "research_revision/output/floodnet_v1/model_bundle_v1/manifest.json": "86c4d693e09aa9f18dfe31c2fddf1a40622b1be6e6a0f2a320b38178ca65c863",
+  "research_revision/output/release_20261129/bundle/examples.json": "f457f911f7766f4a43dfd7b4d524084225ebef1fa55202c82d7a8b6bbc31ed5f",
+  "research_revision/output/release_20261129/bundle/h10.ubj": "e474910b7769e7530371a28bdbc7b91b88f04921c57f36576c4085fc199710da",
+  "research_revision/output/release_20261129/bundle/h15.ubj": "e745e466531af3395446cc05521b13e1c8c02870102e4cdff36c6fe0033dc781",
+  "research_revision/output/release_20261129/bundle/h30.ubj": "e9286fb8bc4b9c23e3ce68aa029a35cd8af7956c37e7dc3ecf1073b784f3f10a",
+  "research_revision/output/release_20261129/bundle/manifest.json": "c7a490eea003a9aae08ae03268b7fe5193569ed7b03cc53071030bdf940d0a15",
+  "research_revision/output/release_20261129/bundle/route_cases.json": "338660d9c5cb25140c1eca9cc640191f1e1e52ca9d0bbdc046a0c5f0943e3234",
+  "backend/app/ai/classifier_danger.joblib": "0c712310acac86492234e63413d93f6fc26b13e92f888b1c2d3e9276098d835f",
+  "backend/app/ai/feature_names.joblib": "f429db2993a084913e170608013b8618c7cddf3b437e8459e9c6b69d2f061c67",
+  "backend/app/ai/model_15m.joblib": "3821a4c93e39a5b3bebbceaf415fe967664ec1289ce9a09f5e35d3e28b8b02ad",
+  "backend/app/ai/model_30m.joblib": "d98803de89ce235ad2b00e18f69ef62dea3e6633e5c19b31b1ab8681ff13e0a6"
+}

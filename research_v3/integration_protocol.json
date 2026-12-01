@@ -1,0 +1,17 @@
+{
+  "id": "nyc_15_30_to_hanoi_routes_v3_controlled_replay",
+  "route_cases": "all 12 evaluation OD red_midpoint_amber_downstream cases from frozen routing_v1; report and exclude non-READY cases, never silently replace",
+  "candidate_pool": "same cached union of routes for every policy/ranker, candidate-limited; no new routing HTTP calls",
+  "deployment_selection": "3 deployments present in test ranked by number of train windows descending, tie deployment id; no use of label values or errors",
+  "pairings": "cyclic pairs (0,1), (1,2), (2,0); intersect exact UTC decision timestamps; no fill, shift or extrapolation of missing station observations",
+  "spatial_mapping": "first trace drives fixed primary45m disk and second drives downstream80m disk from each frozen synthetic Hanoi layout; both disks can change level independently",
+  "levels": "0=below10cm; 1=10..below20cm; 2=at least20cm",
+  "sensor_policy": "current raw input gives observed level 0/1/2; forecast >=10 or classifier score at validation threshold adds amber1 only; current red2 retained",
+  "ai_policies": ["sensor_only", "regression_plus_sensor", "classifier_plus_sensor", "hybrid_plus_sensor"],
+  "rankers": ["fastest", "v3", "budget120"],
+  "truth": "future processed label at selected horizon for both points; synthetic footprint extent fixed, not measured Hanoi flood or arrival-time safety",
+  "denominators": "baseline-affected future red decisions for hard avoidance; separately any-hazard affected, amber/red exposure, dry detours, refusals, route switches",
+  "budget_reference": "fastest candidate safe against predicted/current red zones, not unconstrained fastest",
+  "latency": "measure offline geometry assessment plus ranking and baseline selection separately; cached route network latency excluded; not end-to-end browser/API response latency",
+  "limitations": ["NYC depths transplanted onto synthetic Hanoi footprints for controlled simulation", "same traces reused across OD mappings and rankers: scenario decisions are correlated, not independent observations", "current raw sensor may disagree with offline processed silver labels", "cached candidate pool may miss available routes for a changed two-point hazard state", "car routing profile and estimated ETA; not field motorcycle validation", "no hyperparameter selection from this exploratory replay"]
+}

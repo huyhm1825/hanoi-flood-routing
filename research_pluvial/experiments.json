@@ -1,0 +1,75 @@
+{
+  "seed": 20261128,
+  "threads": 4,
+  "xgb": {
+    "n_estimators": 250,
+    "learning_rate": 0.05,
+    "min_child_weight": 5,
+    "reg_lambda": 1.0,
+    "tree_method": "hist",
+    "device": "cpu",
+    "max_bin": 2048,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0
+  },
+  "threshold_grid": [
+    0,
+    0.0001,
+    0.0003,
+    0.001,
+    0.003,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    0.99,
+    1.0
+  ],
+  "gate": {
+    "min_precision": 0.2,
+    "min_true_positive_bins": 5,
+    "min_alert_bins": 10,
+    "max_false_alarm_episodes_per_day": 0.1
+  },
+  "candidates": [
+    {
+      "id": "endpoint_d3_plain",
+      "label": "endpoint",
+      "depth": 3,
+      "weight": "none"
+    },
+    {
+      "id": "risk_d3_plain",
+      "label": "risk",
+      "depth": 3,
+      "weight": "none"
+    },
+    {
+      "id": "risk_d3_sqrt",
+      "label": "risk",
+      "depth": 3,
+      "weight": "sqrt"
+    },
+    {
+      "id": "risk_d5_sqrt",
+      "label": "risk",
+      "depth": 5,
+      "weight": "sqrt"
+    }
+  ],
+  "horizon_recipe": "Select among risk models on10-minute validation; train same recipe at15/30 and select thresholds on respectivevalidation, no model search at thosehorizons",
+  "probabilities": "Raw scores uncalibrated, especially weighted models; not a displayed chance percentage",
+  "gate_status": "Research design criterion; not an operational safety standard"
+}

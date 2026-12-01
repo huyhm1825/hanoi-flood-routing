@@ -1,0 +1,162 @@
+[
+  {
+    "id": "TP",
+    "label": "Cảnh báo đúng",
+    "row_index": 2143377,
+    "split": "validation",
+    "deployment": "ugliest_cyan_elephant",
+    "input": {
+      "data_source": "historical_nyc",
+      "decision_at": "2023-01-03T17:05:00+00:00",
+      "history_cm": [
+        9.699999809265137,
+        9.100000381469727,
+        8.899999618530273,
+        8.199999809265137,
+        8.050000190734863,
+        7.900000095367432
+      ],
+      "history_at": [
+        "2023-01-03T17:05:00+00:00",
+        "2023-01-03T17:00:00+00:00",
+        "2023-01-03T16:55:00+00:00",
+        "2023-01-03T16:50:00+00:00",
+        "2023-01-03T16:45:00+00:00",
+        "2023-01-03T16:40:00+00:00"
+      ],
+      "last_raw_cm": 9.699999809265137,
+      "last_raw_at": "2023-01-03T17:02:35.897003+00:00"
+    },
+    "expected_scores": [
+      0.9684809446334839,
+      0.9717175364494324,
+      0.9421647191047668
+    ],
+    "reference_risk": [
+      1,
+      1,
+      1
+    ],
+    "reference_definition": "retrospective processed labels for display only; never sent into inference"
+  },
+  {
+    "id": "FP",
+    "label": "Báo sai",
+    "row_index": 2143379,
+    "split": "validation",
+    "deployment": "ugliest_cyan_elephant",
+    "input": {
+      "data_source": "historical_nyc",
+      "decision_at": "2023-01-03T17:55:00+00:00",
+      "history_cm": [
+        9.850000381469727,
+        10.050000190734863,
+        10.0,
+        10.199999809265137,
+        10.5,
+        10.899999618530273
+      ],
+      "history_at": [
+        "2023-01-03T17:55:00+00:00",
+        "2023-01-03T17:50:00+00:00",
+        "2023-01-03T17:45:00+00:00",
+        "2023-01-03T17:40:00+00:00",
+        "2023-01-03T17:35:00+00:00",
+        "2023-01-03T17:30:00+00:00"
+      ],
+      "last_raw_cm": 9.800000190734863,
+      "last_raw_at": "2023-01-03T17:54:24.625000+00:00"
+    },
+    "expected_scores": [
+      0.9863568544387817,
+      0.9893016219139099,
+      0.9954095482826233
+    ],
+    "reference_risk": [
+      0,
+      0,
+      0
+    ],
+    "reference_definition": "retrospective processed labels for display only; never sent into inference"
+  },
+  {
+    "id": "FN",
+    "label": "Bỏ sót",
+    "row_index": 1925141,
+    "split": "validation",
+    "deployment": "tired_red_monkey",
+    "input": {
+      "data_source": "historical_nyc",
+      "decision_at": "2023-01-08T20:55:00+00:00",
+      "history_cm": [
+        0.0,
+        9.199999809265137,
+        9.100000381469727,
+        18.399999618530273,
+        0.0,
+        0.5
+      ],
+      "history_at": [
+        "2023-01-08T20:55:00+00:00",
+        "2023-01-08T20:50:00+00:00",
+        "2023-01-08T20:45:00+00:00",
+        "2023-01-08T20:40:00+00:00",
+        "2023-01-08T20:35:00+00:00",
+        "2023-01-08T20:30:00+00:00"
+      ],
+      "last_raw_cm": 0.0,
+      "last_raw_at": "2023-01-08T20:54:47.683000+00:00"
+    },
+    "expected_scores": [
+      0.2502053678035736,
+      0.1240038126707077,
+      0.6251435875892639
+    ],
+    "reference_risk": [
+      1,
+      1,
+      1
+    ],
+    "reference_definition": "retrospective processed labels for display only; never sent into inference"
+  },
+  {
+    "id": "TN",
+    "label": "Không cảnh báo, không vượt ngưỡng",
+    "row_index": 43259,
+    "split": "validation",
+    "deployment": "asleep_apricot_bedbug",
+    "input": {
+      "data_source": "historical_nyc",
+      "decision_at": "2023-01-02T00:30:00+00:00",
+      "history_cm": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "history_at": [
+        "2023-01-02T00:30:00+00:00",
+        "2023-01-02T00:25:00+00:00",
+        "2023-01-02T00:20:00+00:00",
+        "2023-01-02T00:15:00+00:00",
+        "2023-01-02T00:10:00+00:00",
+        "2023-01-02T00:05:00+00:00"
+      ],
+      "last_raw_cm": 0.0,
+      "last_raw_at": "2023-01-02T00:28:58.542000+00:00"
+    },
+    "expected_scores": [
+      0.0015153959393501282,
+      0.0021218289621174335,
+      0.0047746081836521626
+    ],
+    "reference_risk": [
+      0,
+      0,
+      0
+    ],
+    "reference_definition": "retrospective processed labels for display only; never sent into inference"
+  }
+]

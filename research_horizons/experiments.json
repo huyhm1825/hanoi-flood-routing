@@ -1,0 +1,36 @@
+{
+  "seed": 20261128,
+  "threads": 4,
+  "xgb": {
+    "n_estimators": 250,
+    "max_depth": 3,
+    "learning_rate": 0.05,
+    "min_child_weight": 5,
+    "reg_lambda": 1.0,
+    "tree_method": "hist",
+    "device": "cpu",
+    "max_bin": 2048,
+    "subsample": 1.0,
+    "colsample_bytree": 1.0
+  },
+  "threshold_grid": [
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "regressor": "XGB L1 delta, train-only wet balancing per horizon, add current depth once and clip zero",
+  "classifier": "Unweighted XGBClassifier per horizon; uncalibrated score; same fixed tree configuration",
+  "hybrid": "regression>=10 OR classifier score>=validation-tuned threshold",
+  "comparison": "Persistence, linear rate10, fixed XGB L1-delta, classifier, hybrid; no retuning on test"
+}

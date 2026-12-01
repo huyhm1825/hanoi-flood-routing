@@ -1,0 +1,20 @@
+{
+  "id":"hanoi_application_external_nyc_exploratory_v2",
+  "scope":"Hanoi remains application setting. NYC external benchmark, not Hanoi accuracy.",
+  "seed":20261128,
+  "threads":4,
+  "test_status":"Previously inspected v1 test. All v2 test results exploratory; no independent test claim.",
+  "selection":"minimum validation bMAE, tie by candidate id; no fit on validation; no default web deployment",
+  "threshold_cm":10,
+  "shared":{"n_estimators":250,"learning_rate":0.05,"max_depth":3,"min_child_weight":5,"reg_lambda":1.0,"tree_method":"hist","device":"cpu","subsample":1.0,"colsample_bytree":1.0},
+  "candidates":[
+    {"id":"l2_depth_w5_b256","loss":"l2","target":"depth","wet_weight":5,"max_bin":256},
+    {"id":"l2_depth_balanced_b256","loss":"l2","target":"depth","wet_weight":"balanced","max_bin":256},
+    {"id":"l2_depth_balanced_b2048","loss":"l2","target":"depth","wet_weight":"balanced","max_bin":2048},
+    {"id":"l2_depth_w25_b2048","loss":"l2","target":"depth","wet_weight":25,"max_bin":2048},
+    {"id":"l1_delta_w5_b256","loss":"l1","target":"delta","wet_weight":5,"max_bin":256},
+    {"id":"l1_delta_balanced_b2048","loss":"l1","target":"delta","wet_weight":"balanced","max_bin":2048},
+    {"id":"l1_depth_balanced_b2048","loss":"l1","target":"depth","wet_weight":"balanced","max_bin":2048},
+    {"id":"l2_delta_balanced_b2048","loss":"l2","target":"delta","wet_weight":"balanced","max_bin":2048}
+  ]
+}

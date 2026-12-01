@@ -1,0 +1,31 @@
+{
+  "id": "pluvial_raw_feature_ablation_v2_20261128",
+  "application": "Hanoi; NYC pluvial is external exploratory evidence",
+  "horizon_roles": {
+    "primary": 10,
+    "comparison": 15,
+    "research": 30
+  },
+  "dataset": "Exactly frozen pluvialv1 rows, labels, splits and order; no dropped training rows",
+  "features": "Original17causalmedian-history plus9current-bin raw statistics: last,age,last-minus-median,first-to-last rate,last-step rate,range,count,span,rate-available flag",
+  "units": "cm,seconds,cm/min; rates use actual timestamp gaps; single valid sample has0rate plusavailability0",
+  "missing": "Invalid finalraw invalidates bin asv1; conflict rule unchanged; all oldcohort rows must join tofinite newfeatures or fail",
+  "boundaries": "Rightclosed5-minute bins; only observations<=decision; crossfile overlaps reaggregate originalraw",
+  "training": "Same full frozen current-median<10cohort and fixed selectedXGBd5sqrt recipe for allfeatures; nohyperparametersearch",
+  "primary_evaluation": "Strict prewarning: currentmedian<10 AND last_raw<10. Same mask for allmodels. Onset cohort filtered identically and requires valid opportunity within10m.",
+  "secondary_evaluation": [
+    "Original frozen median<10 population for continuity",
+    "Strict currentraw<10 andsampleage<=60s sensitivity; same subset for allmodels"
+  ],
+  "selection": "Validation-only sameprecision/falsealarmgates; maxonsetrecall thenF0.5. Selectfeatureson10, applysamefeaturechoice15/30, thresholdspervalidation.",
+  "comparators": "base17 frozenmodel reused because trainrows/labels/recipe unchanged; threshold retuned onstrictvalidation; also originalthresholdcontinuity comparator",
+  "target": "Unchanged anylastprocessedbin>=10amongfuture5-minute checkpoints within10/15/30, completefuture30mcoverage; notcontinuousmax",
+  "limitations": [
+    "Seen-test already inspected; exploratory study",
+    "NoHanoi validation",
+    "Offlineprocessedlabels andsensorrelativelevels",
+    "Timestampcausality, no measured ingestion/publicationdelay",
+    "Newobserved-currentfloods are not counted asearlywarnings",
+    "No calibrated risk percentage or defaultwebreplacement"
+  ]
+}

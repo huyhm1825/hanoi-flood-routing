@@ -1,0 +1,36 @@
+{
+  "seed": 20261128,
+  "threads": 4,
+  "threshold_grid": [
+    0,
+    0.0001,
+    0.0003,
+    0.001,
+    0.003,
+    0.01,
+    0.02,
+    0.03,
+    0.05,
+    0.075,
+    0.1,
+    0.15,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    0.99,
+    1.0
+  ],
+  "gate": {
+    "min_precision": 0.2,
+    "min_true_positive_bins": 5,
+    "min_alert_bins": 10,
+    "max_false_alarm_episodes_per_day": 0.1
+  },
+  "recipe": "Exactparamsfromfrozenpluvialv1risk_d5_sqrt perhorizon; only feature columns vary"
+}

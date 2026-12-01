@@ -1,0 +1,20 @@
+{
+  "source": "https://github.com/leducanh200528112005-ai/IOT-Nh-m-3",
+  "baseline_commit": "cf18463f5f902080787031b9a7c82a5efbe08673",
+  "scope": "Experimental IoT flood monitoring, forecasting and candidate route ranking for Hanoi; external NYC data used for forecast research.",
+  "included": [
+    "Application and device source",
+    "Research pipelines and protocols",
+    "Required inference bundles",
+    "Simulation and replay inputs",
+    "Frozen routing evaluation and verification scripts"
+  ],
+  "excluded": [
+    "Credentials",
+    "Private database history",
+    "Full raw training archive",
+    "Local environments and caches"
+  ],
+  "attribution": "Built on the collaborative IOT-Nh-m-3 codebase; see PROVENANCE.md.",
+  "runtime": "Windows; Python 3.14, Node.js 24, Docker Desktop; SETUP.ps1 then CHAY_PROJECT.ps1"
+}

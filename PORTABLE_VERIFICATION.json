@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "verified_on": "2026-11-30",
+  "tested_application_commit": "4106242e53527b49aa743f81210c70edbab35723",
+  "environment": {
+    "os": "Windows",
+    "python": "3.14.2",
+    "node": "24.19.0",
+    "npm": "11.17.0",
+    "isolation": "new clone, fresh venv, npm ci, separate new Docker project/volumes"
+  },
+  "checks": {
+    "fresh_setup": true,
+    "frontend_unit_tests": 12,
+    "frontend_component_tests": 24,
+    "frontend_build_modules": 115,
+    "typescript": "passed",
+    "python_dependency_consistency": "pip check passed",
+    "backend": {
+      "passed": 179,
+      "skipped": 1,
+      "failures": 0,
+      "database_tests_enabled": true,
+      "mqtt_publish_test_enabled": false
+    },
+    "runtime": "ready; database ok; MQTT connected; frontend HTTP 200; 17 demo points",
+    "artifacts": "all runtime-artifacts.json checksums match",
+    "models": "both research bundles load; four exact inference examples match",
+    "routing": "live Budget120 avoids observed flood and respects 120-second candidate ETA budget",
+    "frozen_routing": {
+      "cases": 60,
+      "matching_selections": 180,
+      "new_independent_benchmark": false
+    }
+  },
+  "ports": {
+    "web": 5184,
+    "api": 8011,
+    "db": 5443,
+    "mqtt": 1894
+  },
+  "previous_acceptance": {
+    "verified_on": "2026-11-29",
+    "tested_application_commit": "c2f0a7ec49caf5fec4206cbeaf35632d611a9286",
+    "repeat_setup": true,
+    "repeat_preserves_credentials": true,
+    "note": "Repeat-setup checks belong to 2026-11-29; not rerun on 2026-11-30."
+  },
+  "limitations": [
+    "Verified on this Windows machine; a second physical machine is not yet tested.",
+    "Clean environments may reuse download caches.",
+    "React component tests use jsdom and mocked GPS/APIs; not visual or hardware tests.",
+    "Internet needed for initial dependencies, map tiles, geocoding and external routing.",
+    "No new AI accuracy or field safety evaluation."
+  ],
+  "evidence_sha256": {
+    "clone-ui-setup-20261130.log": "172567195d86b8cb3c12ac7d5bb0a20be7758425af0f8a6a5385ae8e2b03d937",
+    "clone-ui-checks-20261130.log": "34fa0f4396c37896268aabd6282611d93a2c0f6b80af3d85e708fe44434bfec2"
+  }
+}

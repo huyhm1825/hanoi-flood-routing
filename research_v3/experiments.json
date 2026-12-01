@@ -1,0 +1,40 @@
+{
+  "experiment_id": "v3_15_30_paired_exploratory_20261128",
+  "seed": 20261128,
+  "threads": 4,
+  "selection": "per horizon: minimum validation balanced MAE, tie by candidate id; family winners also selected on validation; no refit; old test exploratory only",
+  "comparison_note": "Five families; ML has train-only wet balancing and both direct/delta candidates. This is a comparison of configured pipelines, not an isolated algorithm-only effect.",
+  "threshold_cm": 10.0,
+  "postprocess": "add current depth exactly once for delta targets, then nonnegative clip for all forecasts",
+  "baselines": ["persistence", "linear10"],
+  "linear10": "depth_now + horizon_minutes * rate10; rate10 is feature index 7",
+  "rf": {"n_estimators": 150, "max_depth": 8, "min_samples_leaf": 5, "max_features": 1.0, "bootstrap": true, "max_samples": 0.7},
+  "xgb": {"n_estimators": 250, "max_depth": 3, "learning_rate": 0.05, "min_child_weight": 5, "reg_lambda": 1.0, "tree_method": "hist", "device": "cpu", "max_bin": 2048, "subsample": 1.0, "colsample_bytree": 1.0},
+  "candidates": [
+    {"id": "rf_depth_balanced", "family": "random_forest", "target": "depth"},
+    {"id": "rf_delta_balanced", "family": "random_forest", "target": "delta"},
+    {"id": "xgb_l2_depth_balanced", "family": "xgb_l2", "target": "depth"},
+    {"id": "xgb_l2_delta_balanced", "family": "xgb_l2", "target": "delta"},
+    {"id": "xgb_l1_depth_balanced", "family": "xgb_l1", "target": "depth"},
+    {"id": "xgb_l1_delta_balanced", "family": "xgb_l1", "target": "delta"}
+  ],
+  "wet_weight": "number of train dry labels / number of train wet labels; recomputed separately for each horizon, never from validation/test",
+  "classifier": {
+    "families": "XGBClassifier with same 17 features and same tree configuration",
+    "weights": ["unweighted", "sqrt_train_imbalance"],
+    "threshold_grid": [0.01,0.02,0.05,0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,0.95,0.99],
+    "selection": "maximum validation CSI, tie higher recall, higher threshold, then candidate id",
+    "calibration": "raw classifier scores, not calibrated probabilities; report Brier and AP",
+    "hybrid": "selected regression >=10 OR selected classifier score >= separately validation-tuned threshold",
+    "hybrid_selection": "classifier and regression fixed before separate threshold sweep; no use of test"
+  },
+  "events": {
+    "definition": "consecutive positive target bins on valid five-minute coverage; gaps split; unknown onsets censored",
+    "credit": "only alarms whose own target belongs to the episode; first correct alarm decision defines lead",
+    "lead": "target onset bin end minus first correct alarm decision; endpoint resolution 5 min, not exact physical onset",
+    "false_alarm_episode": "consecutive alerts whose own targets are dry; coverage=valid decisions*5/1440 deployment-days",
+    "cross_horizon_warning": "do not directly compare event counts across horizons: paired eligibility shifts valid target coverage"
+  },
+  "bootstrap": {"repetitions": 1000, "cluster": "deployment and UTC decision day", "statistic": "paired selected-model minus persistence balanced MAE", "scope": "sampling uncertainty on seen exploratory test, not correction for model selection or NYC-to-Hanoi shift"},
+  "deployment": "research artifacts only; no automatic web/default replacement"
+}
