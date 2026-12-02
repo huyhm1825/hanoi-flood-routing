@@ -27,6 +27,8 @@ def warning_zone(point, source: str, depth_cm: float) -> dict:
     return {"type": "Feature", "geometry": circle(point), "properties": {
         "station_id": point.id, "name": point.name, "source": source,
         "radius_m": point.exclusion_radius_m, "water_depth_cm": depth_cm,
+        "warning_threshold_cm": getattr(point, "warning_threshold_cm", 10.0),
+        "danger_threshold_cm": getattr(point, "danger_threshold_cm", 20.0),
     }}
 
 

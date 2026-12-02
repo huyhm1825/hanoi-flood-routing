@@ -1,0 +1,29 @@
+{
+  "complete": true,
+  "case_count": 96,
+  "method_decisions": 288,
+  "eligible_by_cohort": {
+    "development": 8,
+    "evaluation": 39,
+    "controlled": 36
+  },
+  "red_selected": 0,
+  "combined_budget_exceeded": 0,
+  "ranking_version": "budget_depth_clearance_v2",
+  "input_sha256": "a343809cf259a7076936e3f237ff122340f6980bab37749af7557d3a0bcb2f02",
+  "artifacts": {
+    "decisions.csv": "e57b47383b1ac0ab417c256d8d96e5fe96b05af9147cf0aa924d8a3203156474",
+    "features.json": "892d9d395140c22e572e865ab5aa6966e119b659a40f2173d74914df92292217",
+    "inputs.json": "a343809cf259a7076936e3f237ff122340f6980bab37749af7557d3a0bcb2f02",
+    "run_lock.json": "8e5dfd9534e12c42a496370f0d4aa516522777bd993ca0af7f2dde6c48a8ed78",
+    "sensitivity_development.csv": "1b8e5838d854cce8486b6c9dacf26da2415353c72c11dc862ab8d5b0c065d833",
+    "summary.csv": "3ffb2962d3470bdc068539b8966d2eb95ae0c6be1e4a8269911013873f082b8d",
+    "summary.json": "32c03ef5460f8ffaee6fc04cd8f9b54bc280463bd6a0cd93049071dfb01f53b6"
+  },
+  "limitations": [
+    "Historical cases already inspected; controlled scenarios are synthetic.",
+    "Group formula adapted to common full-precision feature extraction.",
+    "No field safety, network latency or new independent holdout claim.",
+    "No tuned parameter selected from evaluation results."
+  ]
+}

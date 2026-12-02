@@ -1,0 +1,3877 @@
+[
+  {
+    "case_id": "DEV01_dry",
+    "feature_latency_ms": 1.2896999996883096,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 1390.635,
+        "distance_m": 7944.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1475.984,
+        "distance_m": 9246.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1683.199,
+        "distance_m": 10186.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "DEV01_amber_midpoint",
+    "feature_latency_ms": 4.761899999721209,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 1390.635,
+        "distance_m": 7944.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 119.92676708937611,
+        "depth_weighted_exposure_m": 59.96338354468806,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1475.984,
+        "distance_m": 9246.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 6.524051473661773e-10,
+        "nearest_warning_zone_distance_m": 1057.517767765992
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1683.199,
+        "distance_m": 10186.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 4.2173045131292655e-08,
+        "nearest_warning_zone_distance_m": 849.0742280475496
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1597.18,
+        "distance_m": 8858.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.08627753862778949,
+        "nearest_warning_zone_distance_m": 122.50929927971175
+      }
+    ]
+  },
+  {
+    "case_id": "DEV01_red_midpoint_amber_downstream",
+    "feature_latency_ms": 3.3786000003601657,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 1390.635,
+        "distance_m": 7944.0,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 159.86650402602532,
+        "depth_weighted_exposure_m": 79.93325201301266,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1475.984,
+        "distance_m": 9246.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 5.757904374227603e-10,
+        "nearest_warning_zone_distance_m": 1063.7638672675728
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1683.199,
+        "distance_m": 10186.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.0505005899329628e-06,
+        "nearest_warning_zone_distance_m": 688.3121877544006
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1597.18,
+        "distance_m": 8858.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 159.86650402602532,
+        "depth_weighted_exposure_m": 79.93325201301266,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 1747.94,
+        "distance_m": 9543.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 35.459835312431935,
+        "depth_weighted_exposure_m": 17.729917656215967,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      }
+    ]
+  },
+  {
+    "case_id": "DEV01_overlapping_amber",
+    "feature_latency_ms": 5.652699999700417,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 1390.635,
+        "distance_m": 7944.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 258.5644302474926,
+        "depth_weighted_exposure_m": 129.28221512321647,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1475.984,
+        "distance_m": 9246.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 4.957785291892529e-10,
+        "nearest_warning_zone_distance_m": 1071.2445901325952
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1683.199,
+        "distance_m": 10186.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 8.406964726076075e-09,
+        "nearest_warning_zone_distance_m": 929.7102670291114
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1576.327,
+        "distance_m": 8692.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.028729535779835565,
+        "nearest_warning_zone_distance_m": 177.49147820750886
+      }
+    ]
+  },
+  {
+    "case_id": "DEV02_dry",
+    "feature_latency_ms": 0.01469999915570952,
+    "candidates": []
+  },
+  {
+    "case_id": "DEV02_amber_midpoint",
+    "feature_latency_ms": 0.7525000000896398,
+    "candidates": []
+  },
+  {
+    "case_id": "DEV02_red_midpoint_amber_downstream",
+    "feature_latency_ms": 0.7249000009323936,
+    "candidates": []
+  },
+  {
+    "case_id": "DEV02_overlapping_amber",
+    "feature_latency_ms": 1.3259999996080296,
+    "candidates": []
+  },
+  {
+    "case_id": "DEV03_dry",
+    "feature_latency_ms": 0.8234999986598268,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 1383.074,
+        "distance_m": 8106.999999999999,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1312.973,
+        "distance_m": 7931.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1410.771,
+        "distance_m": 7773.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "DEV03_amber_midpoint",
+    "feature_latency_ms": 2.606900001410395,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 1383.074,
+        "distance_m": 8106.999999999999,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 119.92675312489482,
+        "depth_weighted_exposure_m": 59.96337656244741,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1312.973,
+        "distance_m": 7931.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 7.454838892539111e-18,
+        "nearest_warning_zone_distance_m": 1971.8834168284186
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1410.771,
+        "distance_m": 7773.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 3.517195212664658e-08,
+        "nearest_warning_zone_distance_m": 858.150844327587
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1654.318,
+        "distance_m": 9024.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.04236031060097064,
+        "nearest_warning_zone_distance_m": 158.07717129319266
+      }
+    ]
+  },
+  {
+    "case_id": "DEV03_red_midpoint_amber_downstream",
+    "feature_latency_ms": 3.8409999997384148,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 1383.074,
+        "distance_m": 8106.999999999999,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 159.90768372329845,
+        "depth_weighted_exposure_m": 79.95384186164922,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1312.973,
+        "distance_m": 7931.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 3.561954849158558e-09,
+        "nearest_warning_zone_distance_m": 972.6478163929364
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1410.771,
+        "distance_m": 7773.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 169.69438195741142,
+        "depth_weighted_exposure_m": 84.84719097870571,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1654.318,
+        "distance_m": 9024.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 169.69438195741142,
+        "depth_weighted_exposure_m": 84.84719097870571,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 1480.947,
+        "distance_m": 8145.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.1410765687959089e-06,
+        "nearest_warning_zone_distance_m": 684.1769191295506
+      },
+      {
+        "id": "candidate_6",
+        "duration_s": 1593.753,
+        "distance_m": 8801.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 4.5649142045649474e-18,
+        "nearest_warning_zone_distance_m": 1996.4065977101618
+      }
+    ]
+  },
+  {
+    "case_id": "DEV03_overlapping_amber",
+    "feature_latency_ms": 5.305700000462821,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 1383.074,
+        "distance_m": 8106.999999999999,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 258.5961253011203,
+        "depth_weighted_exposure_m": 129.29806265159988,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1312.973,
+        "distance_m": 7931.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 5.679211701883403e-19,
+        "nearest_warning_zone_distance_m": 2100.61521643325
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1410.771,
+        "distance_m": 7773.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.2109441698629206e-09,
+        "nearest_warning_zone_distance_m": 1026.593273797306
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1593.753,
+        "distance_m": 8801.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 5.679211701883403e-19,
+        "nearest_warning_zone_distance_m": 2100.61521643325
+      }
+    ]
+  },
+  {
+    "case_id": "OD01_dry",
+    "feature_latency_ms": 0.16979999963950831,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 941.192,
+        "distance_m": 5514.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "OD01_amber_midpoint",
+    "feature_latency_ms": 2.3325000001932494,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 941.192,
+        "distance_m": 5514.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 119.9613414801438,
+        "depth_weighted_exposure_m": 59.9806707400719,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1210.538,
+        "distance_m": 6767.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.04112162067575073,
+        "nearest_warning_zone_distance_m": 159.56106226455628
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1682.983,
+        "distance_m": 9755.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0022395394433752554,
+        "nearest_warning_zone_distance_m": 305.0742519945486
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1558.117,
+        "distance_m": 8713.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0032539557676423423,
+        "nearest_warning_zone_distance_m": 286.39419317518787
+      }
+    ]
+  },
+  {
+    "case_id": "OD01_red_midpoint_amber_downstream",
+    "feature_latency_ms": 3.221299999495386,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 941.192,
+        "distance_m": 5514.0,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 159.87199353392919,
+        "depth_weighted_exposure_m": 79.93599676696459,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1210.538,
+        "distance_m": 6767.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 159.87199353392919,
+        "depth_weighted_exposure_m": 79.93599676696459,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1682.983,
+        "distance_m": 9755.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 5.386483115555452e-06,
+        "nearest_warning_zone_distance_m": 606.5808934601265
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1558.117,
+        "distance_m": 8713.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0012178078467693385,
+        "nearest_warning_zone_distance_m": 335.53514417065855
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 1310.996,
+        "distance_m": 6703.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0005639234096848997,
+        "nearest_warning_zone_distance_m": 374.0296057059343
+      },
+      {
+        "id": "candidate_6",
+        "duration_s": 1321.151,
+        "distance_m": 6635.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0012178078467693385,
+        "nearest_warning_zone_distance_m": 335.53514417065855
+      }
+    ]
+  },
+  {
+    "case_id": "OD01_overlapping_amber",
+    "feature_latency_ms": 2.7215999998588813,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 941.192,
+        "distance_m": 5514.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 235.03750993939246,
+        "depth_weighted_exposure_m": 117.51875497003753,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1221.104,
+        "distance_m": 6838.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 6.944127695466192,
+        "depth_weighted_exposure_m": 3.472063847733096,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1682.983,
+        "distance_m": 9755.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 6.944127695466192,
+        "depth_weighted_exposure_m": 3.472063847733096,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      }
+    ]
+  },
+  {
+    "case_id": "OD02_dry",
+    "feature_latency_ms": 0.24300000040966552,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 505.14,
+        "distance_m": 3174.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 647.634,
+        "distance_m": 3521.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "OD02_amber_midpoint",
+    "feature_latency_ms": 2.002799999900162,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 505.14,
+        "distance_m": 3174.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 119.92690194623515,
+        "depth_weighted_exposure_m": 59.963450973117574,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 647.634,
+        "distance_m": 3521.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.042072005921433536,
+        "nearest_warning_zone_distance_m": 158.41863509749342
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 689.638,
+        "distance_m": 3693.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.026395633713730184,
+        "nearest_warning_zone_distance_m": 181.7278336069836
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1012.341,
+        "distance_m": 5701.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 3.0729531962600274e-08,
+        "nearest_warning_zone_distance_m": 864.9020845777278
+      }
+    ]
+  },
+  {
+    "case_id": "OD02_red_midpoint_amber_downstream",
+    "feature_latency_ms": 3.1857999983913032,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 505.14,
+        "distance_m": 3174.0,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 159.90968253051204,
+        "depth_weighted_exposure_m": 79.95484126525602,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 647.634,
+        "distance_m": 3521.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0017131776178253976,
+        "nearest_warning_zone_distance_m": 318.47026884255644
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 689.638,
+        "distance_m": 3693.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 120.70193502078527,
+        "depth_weighted_exposure_m": 60.350967510392636,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1012.341,
+        "distance_m": 5701.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0017131776178253976,
+        "nearest_warning_zone_distance_m": 318.47026884255644
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 701.998,
+        "distance_m": 3700.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.4073090158974648,
+        "nearest_warning_zone_distance_m": 44.90915644034144
+      }
+    ]
+  },
+  {
+    "case_id": "OD02_overlapping_amber",
+    "feature_latency_ms": 3.0322999991767574,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 505.14,
+        "distance_m": 3174.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 211.49348020813596,
+        "depth_weighted_exposure_m": 105.7467401039649,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 647.634,
+        "distance_m": 3521.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 69.23118488674123,
+        "depth_weighted_exposure_m": 34.615592443370616,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 666.497,
+        "distance_m": 3667.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 38.75871618076019,
+        "depth_weighted_exposure_m": 19.379358090380094,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 698.366,
+        "distance_m": 3503.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.03738156168806998,
+        "nearest_warning_zone_distance_m": 164.32888495601821
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 739.156,
+        "distance_m": 3394.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.07907300154637925,
+        "nearest_warning_zone_distance_m": 126.86918914989083
+      }
+    ]
+  },
+  {
+    "case_id": "OD03_dry",
+    "feature_latency_ms": 0.014600000213249587,
+    "candidates": []
+  },
+  {
+    "case_id": "OD03_amber_midpoint",
+    "feature_latency_ms": 0.7716000000073109,
+    "candidates": []
+  },
+  {
+    "case_id": "OD03_red_midpoint_amber_downstream",
+    "feature_latency_ms": 0.9092999989661621,
+    "candidates": []
+  },
+  {
+    "case_id": "OD03_overlapping_amber",
+    "feature_latency_ms": 1.3632999998662854,
+    "candidates": []
+  },
+  {
+    "case_id": "OD04_dry",
+    "feature_latency_ms": 0.6240000002435409,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 863.639,
+        "distance_m": 5229.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 949.162,
+        "distance_m": 5476.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 828.114,
+        "distance_m": 4935.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "OD04_amber_midpoint",
+    "feature_latency_ms": 2.5381000014021993,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 863.639,
+        "distance_m": 5229.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 128.317695112947,
+        "depth_weighted_exposure_m": 64.1588475564735,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 949.162,
+        "distance_m": 5476.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 119.06434533181401,
+        "depth_weighted_exposure_m": 59.532172665907005,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 828.114,
+        "distance_m": 4935.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.137123975358766e-11,
+        "nearest_warning_zone_distance_m": 1259.9966888427691
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 889.035,
+        "distance_m": 5224.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.6255209835149961,
+        "nearest_warning_zone_distance_m": 23.458520142564378
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 935.055,
+        "distance_m": 5002.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0006204595214076837,
+        "nearest_warning_zone_distance_m": 369.25250954452156
+      }
+    ]
+  },
+  {
+    "case_id": "OD04_red_midpoint_amber_downstream",
+    "feature_latency_ms": 3.7701000001106877,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 863.639,
+        "distance_m": 5229.0,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 159.88101363380505,
+        "depth_weighted_exposure_m": 79.94050681690253,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 949.162,
+        "distance_m": 5476.0,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 7.280561839611925e-09,
+        "nearest_warning_zone_distance_m": 936.9028900972422
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 828.114,
+        "distance_m": 4935.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.007031894509249159,
+        "nearest_warning_zone_distance_m": 247.8649560120315
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 889.035,
+        "distance_m": 5224.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 159.88101363380505,
+        "depth_weighted_exposure_m": 79.94050681690253,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 935.055,
+        "distance_m": 5002.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 159.88101363380505,
+        "depth_weighted_exposure_m": 79.94050681690253,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_6",
+        "duration_s": 1466.637,
+        "distance_m": 9671.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 4.49063498034429e-10,
+        "nearest_warning_zone_distance_m": 1076.1928408586605
+      },
+      {
+        "id": "candidate_7",
+        "duration_s": 1319.849,
+        "distance_m": 7357.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.4687990276543548,
+        "nearest_warning_zone_distance_m": 37.879055741881125
+      }
+    ]
+  },
+  {
+    "case_id": "OD04_overlapping_amber",
+    "feature_latency_ms": 3.8146999995660735,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 863.639,
+        "distance_m": 5229.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 231.84721016067397,
+        "depth_weighted_exposure_m": 115.92360508103684,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 949.162,
+        "distance_m": 5476.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 231.84721016067397,
+        "depth_weighted_exposure_m": 115.92360508103684,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 828.114,
+        "distance_m": 4935.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 5.512124781116224e-10,
+        "nearest_warning_zone_distance_m": 1065.945037920092
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 904.38,
+        "distance_m": 5525.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.11722722798239514,
+        "nearest_warning_zone_distance_m": 107.18205540762959
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 909.635,
+        "distance_m": 5148.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.1466602077237028,
+        "nearest_warning_zone_distance_m": 95.98184399775664
+      }
+    ]
+  },
+  {
+    "case_id": "OD05_dry",
+    "feature_latency_ms": 0.6473000012192642,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 918.368,
+        "distance_m": 5433.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 984.458,
+        "distance_m": 5618.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1115.337,
+        "distance_m": 6210.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "OD05_amber_midpoint",
+    "feature_latency_ms": 2.2559999997611158,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 918.368,
+        "distance_m": 5433.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 119.98579619126403,
+        "depth_weighted_exposure_m": 59.992898095632015,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 984.458,
+        "distance_m": 5618.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.8420482481327508e-08,
+        "nearest_warning_zone_distance_m": 890.4901306561018
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1115.337,
+        "distance_m": 6210.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 3.6087746414155225e-11,
+        "nearest_warning_zone_distance_m": 1202.253387136079
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1066.967,
+        "distance_m": 5305.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.006771022303631418,
+        "nearest_warning_zone_distance_m": 249.75515992451713
+      }
+    ]
+  },
+  {
+    "case_id": "OD05_red_midpoint_amber_downstream",
+    "feature_latency_ms": 2.8243000015208963,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 918.368,
+        "distance_m": 5433.0,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 159.94112443978383,
+        "depth_weighted_exposure_m": 79.97056221989192,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 984.458,
+        "distance_m": 5618.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 159.94112443978383,
+        "depth_weighted_exposure_m": 79.97056221989192,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1115.337,
+        "distance_m": 6210.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 3.615493881570942e-06,
+        "nearest_warning_zone_distance_m": 626.5141045805135
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1066.967,
+        "distance_m": 5305.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0007277105613973645,
+        "nearest_warning_zone_distance_m": 361.28035846608975
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 1606.841,
+        "distance_m": 9859.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 3.615493881570942e-06,
+        "nearest_warning_zone_distance_m": 626.5141045805135
+      }
+    ]
+  },
+  {
+    "case_id": "OD05_overlapping_amber",
+    "feature_latency_ms": 3.434600001128274,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 918.368,
+        "distance_m": 5433.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 233.959063707834,
+        "depth_weighted_exposure_m": 116.97953185333031,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 984.458,
+        "distance_m": 5618.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 2.9473027891967317e-09,
+        "nearest_warning_zone_distance_m": 982.1187696788373
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1115.337,
+        "distance_m": 6210.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 4.541202633850854e-11,
+        "nearest_warning_zone_distance_m": 1190.7622074318185
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1105.98,
+        "distance_m": 5383.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.2846004625203741,
+        "nearest_warning_zone_distance_m": 62.83344840841373
+      }
+    ]
+  },
+  {
+    "case_id": "OD06_dry",
+    "feature_latency_ms": 0.5108000004838686,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 840.25,
+        "distance_m": 4459.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 914.995,
+        "distance_m": 4380.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 949.473,
+        "distance_m": 4413.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "OD06_amber_midpoint",
+    "feature_latency_ms": 2.354600001126528,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 840.25,
+        "distance_m": 4459.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 119.96108369126574,
+        "depth_weighted_exposure_m": 59.98054184563287,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 914.995,
+        "distance_m": 4380.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.003008597489104293,
+        "nearest_warning_zone_distance_m": 290.31406296368465
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 949.473,
+        "distance_m": 4413.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0004058516476501432,
+        "nearest_warning_zone_distance_m": 390.4761432506919
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 997.829,
+        "distance_m": 4739.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.004921022840363801,
+        "nearest_warning_zone_distance_m": 265.7119437851038
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 1252.383,
+        "distance_m": 6417.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 4.5433910535788745e-10,
+        "nearest_warning_zone_distance_m": 1075.6088634299047
+      }
+    ]
+  },
+  {
+    "case_id": "OD06_red_midpoint_amber_downstream",
+    "feature_latency_ms": 3.3075999999709893,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 840.25,
+        "distance_m": 4459.0,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 159.90553389263295,
+        "depth_weighted_exposure_m": 79.95276694631647,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 914.995,
+        "distance_m": 4380.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 7.343020378848942e-06,
+        "nearest_warning_zone_distance_m": 591.0880152111512
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 949.473,
+        "distance_m": 4413.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 159.90553389263295,
+        "depth_weighted_exposure_m": 79.95276694631647,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 997.829,
+        "distance_m": 4739.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 159.90553389263295,
+        "depth_weighted_exposure_m": 79.95276694631647,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 1252.383,
+        "distance_m": 6417.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.201687992957415e-05,
+        "nearest_warning_zone_distance_m": 566.4599117899461
+      },
+      {
+        "id": "candidate_6",
+        "duration_s": 1020.047,
+        "distance_m": 4679.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0008182511046130637,
+        "nearest_warning_zone_distance_m": 355.41706473068797
+      }
+    ]
+  },
+  {
+    "case_id": "OD06_overlapping_amber",
+    "feature_latency_ms": 5.234600001131184,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 840.25,
+        "distance_m": 4459.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 224.23387758229075,
+        "depth_weighted_exposure_m": 112.11693879103711,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 914.995,
+        "distance_m": 4380.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.4597623622273995,
+        "nearest_warning_zone_distance_m": 38.85227634191106
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 949.473,
+        "distance_m": 4413.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 4.559032702803013e-05,
+        "nearest_warning_zone_distance_m": 499.7907495262122
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 997.829,
+        "distance_m": 4739.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.4645227471025451,
+        "nearest_warning_zone_distance_m": 38.337237538501824
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 1252.383,
+        "distance_m": 6417.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 2.717111589838359e-08,
+        "nearest_warning_zone_distance_m": 871.0555671688404
+      }
+    ]
+  },
+  {
+    "case_id": "OD07_dry",
+    "feature_latency_ms": 1.5958999993017642,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 1402.088,
+        "distance_m": 8899.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1485.107,
+        "distance_m": 8725.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1505.022,
+        "distance_m": 9355.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "OD07_amber_midpoint",
+    "feature_latency_ms": 5.408299999544397,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 1402.088,
+        "distance_m": 8899.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 119.98656493188668,
+        "depth_weighted_exposure_m": 59.99328246594334,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1485.107,
+        "distance_m": 8725.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 5.6411663437485214e-11,
+        "nearest_warning_zone_distance_m": 1179.9172590133717
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1505.022,
+        "distance_m": 9355.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.1373177336081864e-19,
+        "nearest_warning_zone_distance_m": 2181.0222071036687
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1432.312,
+        "distance_m": 8521.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 6.525969406805626e-05,
+        "nearest_warning_zone_distance_m": 481.85679773519007
+      }
+    ]
+  },
+  {
+    "case_id": "OD07_red_midpoint_amber_downstream",
+    "feature_latency_ms": 5.5370999998558545,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 1402.088,
+        "distance_m": 8899.0,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 160.04615715014208,
+        "depth_weighted_exposure_m": 80.02307857507104,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1485.107,
+        "distance_m": 8725.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.00042009996022114983,
+        "nearest_warning_zone_distance_m": 388.75089372389726
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1505.022,
+        "distance_m": 9355.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.00042009996022114983,
+        "nearest_warning_zone_distance_m": 388.75089372389726
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1432.312,
+        "distance_m": 8521.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 160.04615715014208,
+        "depth_weighted_exposure_m": 80.02307857507104,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 1704.055,
+        "distance_m": 10344.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.5567310703871495e-16,
+        "nearest_warning_zone_distance_m": 1819.9386666454077
+      }
+    ]
+  },
+  {
+    "case_id": "OD07_overlapping_amber",
+    "feature_latency_ms": 7.056100001136656,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 1402.088,
+        "distance_m": 8899.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 268.7147077059739,
+        "depth_weighted_exposure_m": 134.35735385322178,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1485.107,
+        "distance_m": 8725.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 6.927650662418679e-11,
+        "nearest_warning_zone_distance_m": 1169.645763848074
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1505.022,
+        "distance_m": 9355.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 6.976464785898273e-21,
+        "nearest_warning_zone_distance_m": 2320.587232103441
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1432.312,
+        "distance_m": 8521.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 9.946578618213264e-08,
+        "nearest_warning_zone_distance_m": 806.1726054690201
+      }
+    ]
+  },
+  {
+    "case_id": "OD08_dry",
+    "feature_latency_ms": 2.926600000137114,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 2018.376,
+        "distance_m": 13126.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 2402.504,
+        "distance_m": 15087.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 2570.537,
+        "distance_m": 15704.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "OD08_amber_midpoint",
+    "feature_latency_ms": 11.677399999825866,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 2018.376,
+        "distance_m": 13126.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 119.95623850262348,
+        "depth_weighted_exposure_m": 59.97811925131174,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 2402.504,
+        "distance_m": 15087.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 7.532036181317117e-14,
+        "nearest_warning_zone_distance_m": 1510.8512943726678
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 2570.537,
+        "distance_m": 15704.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 2.772741500087804e-10,
+        "nearest_warning_zone_distance_m": 1100.3007193979709
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 2447.268,
+        "distance_m": 14720.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.00046377377981409704,
+        "nearest_warning_zone_distance_m": 383.8056834065049
+      }
+    ]
+  },
+  {
+    "case_id": "OD08_red_midpoint_amber_downstream",
+    "feature_latency_ms": 13.381800001297961,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 2018.376,
+        "distance_m": 13126.0,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 159.83641773512144,
+        "depth_weighted_exposure_m": 79.91820886756072,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 2402.504,
+        "distance_m": 15087.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 3.895816543292807e-19,
+        "nearest_warning_zone_distance_m": 2119.460673534624
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 2570.537,
+        "distance_m": 15704.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 4.9399393200798624e-08,
+        "nearest_warning_zone_distance_m": 841.1663848106309
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 2447.268,
+        "distance_m": 14720.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 159.83641773512144,
+        "depth_weighted_exposure_m": 79.91820886756072,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 3128.347,
+        "distance_m": 19981.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.4642479097294544e-23,
+        "nearest_warning_zone_distance_m": 2628.9057700206486
+      }
+    ]
+  },
+  {
+    "case_id": "OD08_overlapping_amber",
+    "feature_latency_ms": 13.680699999895296,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 2018.376,
+        "distance_m": 13126.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 310.7634659487838,
+        "depth_weighted_exposure_m": 155.38173297431015,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 2402.504,
+        "distance_m": 15087.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 6.607219700553272e-08,
+        "nearest_warning_zone_distance_m": 826.6258899381434
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 2570.537,
+        "distance_m": 15704.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 5.615398075386804e-10,
+        "nearest_warning_zone_distance_m": 1065.0169224634892
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 2342.08,
+        "distance_m": 14308.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.08374938386622138,
+        "nearest_warning_zone_distance_m": 123.996323256263
+      }
+    ]
+  },
+  {
+    "case_id": "OD09_dry",
+    "feature_latency_ms": 1.5137000009417534,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 605.377,
+        "distance_m": 4050.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 680.17,
+        "distance_m": 4001.0000000000005,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 740.526,
+        "distance_m": 4350.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "OD09_amber_midpoint",
+    "feature_latency_ms": 6.321499999103253,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 605.377,
+        "distance_m": 4050.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 119.86700432110489,
+        "depth_weighted_exposure_m": 59.93350216055244,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 680.17,
+        "distance_m": 4001.0000000000005,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.002381075328768607,
+        "nearest_warning_zone_distance_m": 302.01015372638994
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 740.526,
+        "distance_m": 4350.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.002381075328768607,
+        "nearest_warning_zone_distance_m": 302.01015372638994
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 638.597,
+        "distance_m": 3729.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.002381075328768607,
+        "nearest_warning_zone_distance_m": 302.01015372638994
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 788.543,
+        "distance_m": 4630.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.4835582834507394e-10,
+        "nearest_warning_zone_distance_m": 1131.570374108192
+      }
+    ]
+  },
+  {
+    "case_id": "OD09_red_midpoint_amber_downstream",
+    "feature_latency_ms": 6.259600000703358,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 605.377,
+        "distance_m": 4050.0,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 188.7054197567225,
+        "depth_weighted_exposure_m": 94.35270987836125,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 680.17,
+        "distance_m": 4001.0000000000005,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0003830498593666048,
+        "nearest_warning_zone_distance_m": 393.3672698071302
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 740.526,
+        "distance_m": 4350.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.1360714683388523e-07,
+        "nearest_warning_zone_distance_m": 799.5259710184068
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 638.597,
+        "distance_m": 3729.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.1360714683388523e-07,
+        "nearest_warning_zone_distance_m": 799.5259710184068
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 788.543,
+        "distance_m": 4630.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 8.198863184723173e-08,
+        "nearest_warning_zone_distance_m": 815.8342617651194
+      }
+    ]
+  },
+  {
+    "case_id": "OD09_overlapping_amber",
+    "feature_latency_ms": 9.618199999749777,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 605.377,
+        "distance_m": 4050.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 220.22985184475695,
+        "depth_weighted_exposure_m": 110.11492592219902,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 680.17,
+        "distance_m": 4001.0000000000005,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.24611394610909887,
+        "nearest_warning_zone_distance_m": 70.09803273631414
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 740.526,
+        "distance_m": 4350.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.24611394610909887,
+        "nearest_warning_zone_distance_m": 70.09803273631414
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 638.597,
+        "distance_m": 3729.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.24611394610909887,
+        "nearest_warning_zone_distance_m": 70.09803273631414
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 788.543,
+        "distance_m": 4630.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 5.07903905468368e-10,
+        "nearest_warning_zone_distance_m": 1070.0364424353693
+      }
+    ]
+  },
+  {
+    "case_id": "OD10_dry",
+    "feature_latency_ms": 1.8240999997942708,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 985.68,
+        "distance_m": 5829.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1059.216,
+        "distance_m": 6826.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1013.763,
+        "distance_m": 5828.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "OD10_amber_midpoint",
+    "feature_latency_ms": 6.03899999987334,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 985.68,
+        "distance_m": 5829.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 119.98506623300815,
+        "depth_weighted_exposure_m": 59.99253311650408,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1059.216,
+        "distance_m": 6826.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 8.696815344802414e-11,
+        "nearest_warning_zone_distance_m": 1158.2739558304515
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1013.763,
+        "distance_m": 5828.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 8.696815344802414e-11,
+        "nearest_warning_zone_distance_m": 1158.2739558304515
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1000.774,
+        "distance_m": 5694.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.24642017374333872,
+        "nearest_warning_zone_distance_m": 70.03585883579534
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 1105.358,
+        "distance_m": 6611.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.8281558681315877e-07,
+        "nearest_warning_zone_distance_m": 775.739395726549
+      }
+    ]
+  },
+  {
+    "case_id": "OD10_red_midpoint_amber_downstream",
+    "feature_latency_ms": 10.400700000900542,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 985.68,
+        "distance_m": 5829.0,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 159.8181098199723,
+        "depth_weighted_exposure_m": 79.90905490998615,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1059.216,
+        "distance_m": 6826.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 3.482083723238364e-11,
+        "nearest_warning_zone_distance_m": 1204.0402568647235
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1013.763,
+        "distance_m": 5828.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 2.934688549649919e-06,
+        "nearest_warning_zone_distance_m": 636.945461313873
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1000.774,
+        "distance_m": 5694.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 159.8181098199723,
+        "depth_weighted_exposure_m": 79.90905490998615,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 1105.358,
+        "distance_m": 6611.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 159.8181098199723,
+        "depth_weighted_exposure_m": 79.90905490998615,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_6",
+        "duration_s": 1047.761,
+        "distance_m": 5995.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.2682239243575808e-06,
+        "nearest_warning_zone_distance_m": 678.8946560522025
+      },
+      {
+        "id": "candidate_7",
+        "duration_s": 1021.921,
+        "distance_m": 5691.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.08358172334232483,
+        "nearest_warning_zone_distance_m": 124.09652015497517
+      }
+    ]
+  },
+  {
+    "case_id": "OD10_overlapping_amber",
+    "feature_latency_ms": 13.545599998906255,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 985.68,
+        "distance_m": 5829.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 239.97239473189842,
+        "depth_weighted_exposure_m": 119.98619736603163,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1059.216,
+        "distance_m": 6826.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 5.7516985471842704e-08,
+        "nearest_warning_zone_distance_m": 833.5592766627323
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1013.763,
+        "distance_m": 5828.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 5.7516985471842704e-08,
+        "nearest_warning_zone_distance_m": 833.5592766627323
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1000.774,
+        "distance_m": 5694.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.003999040834466517,
+        "nearest_warning_zone_distance_m": 276.0850369000084
+      },
+      {
+        "id": "candidate_5",
+        "duration_s": 1105.358,
+        "distance_m": 6611.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 1.2877913554473632e-07,
+        "nearest_warning_zone_distance_m": 793.2583513755216
+      }
+    ]
+  },
+  {
+    "case_id": "OD11_dry",
+    "feature_latency_ms": 0.14799999917158857,
+    "candidates": []
+  },
+  {
+    "case_id": "OD11_amber_midpoint",
+    "feature_latency_ms": 2.2855999995954335,
+    "candidates": []
+  },
+  {
+    "case_id": "OD11_red_midpoint_amber_downstream",
+    "feature_latency_ms": 2.5585000003047753,
+    "candidates": []
+  },
+  {
+    "case_id": "OD11_overlapping_amber",
+    "feature_latency_ms": 8.326500001203385,
+    "candidates": []
+  },
+  {
+    "case_id": "OD12_dry",
+    "feature_latency_ms": 1.6138000009959796,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 600.771,
+        "distance_m": 4113.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1032.985,
+        "distance_m": 5709.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "OD12_amber_midpoint",
+    "feature_latency_ms": 7.858100001612911,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 600.771,
+        "distance_m": 4113.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 119.93794738840711,
+        "depth_weighted_exposure_m": 59.968973694203555,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1032.985,
+        "distance_m": 5709.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 7.869993446524983e-10,
+        "nearest_warning_zone_distance_m": 1048.1396850113751
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1023.858,
+        "distance_m": 5508.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 2.046797092220952e-06,
+        "nearest_warning_zone_distance_m": 654.961719033144
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1191.832,
+        "distance_m": 7629.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 5.344016278043639e-10,
+        "nearest_warning_zone_distance_m": 1067.4936723834826
+      }
+    ]
+  },
+  {
+    "case_id": "OD12_red_midpoint_amber_downstream",
+    "feature_latency_ms": 6.514699998660944,
+    "candidates": [
+      {
+        "id": "candidate_1",
+        "duration_s": 600.771,
+        "distance_m": 4113.0,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 159.81569030871654,
+        "depth_weighted_exposure_m": 79.90784515435827,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "candidate_2",
+        "duration_s": 1032.985,
+        "distance_m": 5709.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.00016355680322508627,
+        "nearest_warning_zone_distance_m": 435.9175103813259
+      },
+      {
+        "id": "candidate_3",
+        "duration_s": 1023.858,
+        "distance_m": 5508.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.030387924641107872,
+        "nearest_warning_zone_distance_m": 174.6854982617033
+      },
+      {
+        "id": "candidate_4",
+        "duration_s": 1191.832,
+        "distance_m": 7629.0,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.010262991290904924,
+        "nearest_warning_zone_distance_m": 228.9605466455235
+      }
+    ]
+  },
+  {
+    "case_id": "OD12_overlapping_amber",
+    "feature_latency_ms": 3.4575999998196494,
+    "candidates": []
+  },
+  {
+    "case_id": "CONTROL_depth_tradeoff_car",
+    "feature_latency_ms": 4.742600000099628,
+    "candidates": [
+      {
+        "id": "deep_fast",
+        "duration_s": 300,
+        "distance_m": 1159.9999998070066,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 89.99999999912896,
+        "depth_weighted_exposure_m": 80.99999999921607,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "shallow",
+        "duration_s": 325,
+        "distance_m": 1159.9999998076366,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 109.99999999478776,
+        "depth_weighted_exposure_m": 21.999999998957552,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_depth_tradeoff_motorcycle",
+    "feature_latency_ms": 4.083100000570994,
+    "candidates": [
+      {
+        "id": "deep_fast",
+        "duration_s": 300,
+        "distance_m": 1159.9999998070066,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 89.99999999912896,
+        "depth_weighted_exposure_m": 93.14999999909847,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "shallow",
+        "duration_s": 325,
+        "distance_m": 1159.9999998076366,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 109.99999999478776,
+        "depth_weighted_exposure_m": 25.299999998801184,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_depth_tradeoff_pedestrian",
+    "feature_latency_ms": 6.152399999336922,
+    "candidates": [
+      {
+        "id": "deep_fast",
+        "duration_s": 300,
+        "distance_m": 1159.9999998070066,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 89.99999999912896,
+        "depth_weighted_exposure_m": 105.2999999989809,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "shallow",
+        "duration_s": 325,
+        "distance_m": 1159.9999998076366,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 109.99999999478776,
+        "depth_weighted_exposure_m": 28.59999999864482,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_cap_small_gain_car",
+    "feature_latency_ms": 4.759800000101677,
+    "candidates": [
+      {
+        "id": "fast",
+        "duration_s": 300,
+        "distance_m": 1159.9999998070066,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 100.99999999629853,
+        "depth_weighted_exposure_m": 50.49999999814926,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "small_gain",
+        "duration_s": 600,
+        "distance_m": 1159.9999998076366,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 99.99999999636744,
+        "depth_weighted_exposure_m": 49.99999999818372,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_cap_small_gain_motorcycle",
+    "feature_latency_ms": 3.493500000331551,
+    "candidates": [
+      {
+        "id": "fast",
+        "duration_s": 300,
+        "distance_m": 1159.9999998070066,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 100.99999999629853,
+        "depth_weighted_exposure_m": 58.07499999787165,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "small_gain",
+        "duration_s": 600,
+        "distance_m": 1159.9999998076366,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 99.99999999636744,
+        "depth_weighted_exposure_m": 57.499999997911274,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_cap_small_gain_pedestrian",
+    "feature_latency_ms": 3.5884999997506384,
+    "candidates": [
+      {
+        "id": "fast",
+        "duration_s": 300,
+        "distance_m": 1159.9999998070066,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 100.99999999629853,
+        "depth_weighted_exposure_m": 65.64999999759405,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "small_gain",
+        "duration_s": 600,
+        "distance_m": 1159.9999998076366,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 99.99999999636744,
+        "depth_weighted_exposure_m": 64.99999999763884,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_dry_clearance_car",
+    "feature_latency_ms": 2.137899999070214,
+    "candidates": [
+      {
+        "id": "near",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.8025187980449433,
+        "nearest_warning_zone_distance_m": 10.999999994862128
+      },
+      {
+        "id": "far",
+        "duration_s": 322,
+        "distance_m": 1137.9999998373105,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.20189651811708384,
+        "nearest_warning_zone_distance_m": 79.9999999696804
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_dry_clearance_motorcycle",
+    "feature_latency_ms": 3.555400000550435,
+    "candidates": [
+      {
+        "id": "near",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.8025187980449433,
+        "nearest_warning_zone_distance_m": 10.999999994862128
+      },
+      {
+        "id": "far",
+        "duration_s": 322,
+        "distance_m": 1137.9999998373105,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.20189651811708384,
+        "nearest_warning_zone_distance_m": 79.9999999696804
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_dry_clearance_pedestrian",
+    "feature_latency_ms": 1.893600001494633,
+    "candidates": [
+      {
+        "id": "near",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.8025187980449433,
+        "nearest_warning_zone_distance_m": 10.999999994862128
+      },
+      {
+        "id": "far",
+        "duration_s": 322,
+        "distance_m": 1137.9999998373105,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.20189651811708384,
+        "nearest_warning_zone_distance_m": 79.9999999696804
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_overlap_car",
+    "feature_latency_ms": 2.683400000023539,
+    "candidates": [
+      {
+        "id": "through",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 200.00000001446472,
+        "depth_weighted_exposure_m": 145.00000001130982,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "around",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.1495686192274462,
+        "nearest_warning_zone_distance_m": 94.99999999839166
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_overlap_motorcycle",
+    "feature_latency_ms": 1.968600001418963,
+    "candidates": [
+      {
+        "id": "through",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 200.00000001446472,
+        "depth_weighted_exposure_m": 166.7500000130063,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "around",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.1495686192274462,
+        "nearest_warning_zone_distance_m": 94.99999999839166
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_overlap_pedestrian",
+    "feature_latency_ms": 1.852199999120785,
+    "candidates": [
+      {
+        "id": "through",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 200.00000001446472,
+        "depth_weighted_exposure_m": 188.50000001470278,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "around",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.1495686192274462,
+        "nearest_warning_zone_distance_m": 94.99999999839166
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_connector_car",
+    "feature_latency_ms": 1.0945000012725359,
+    "candidates": [
+      {
+        "id": "connector",
+        "duration_s": 300,
+        "distance_m": 949.9999999994302,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 30.000000000275755,
+        "depth_weighted_exposure_m": 27.00000000024818,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "around",
+        "duration_s": 330,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.8187307530988259,
+        "nearest_warning_zone_distance_m": 9.99999999872705
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_connector_motorcycle",
+    "feature_latency_ms": 0.9289999998145504,
+    "candidates": [
+      {
+        "id": "connector",
+        "duration_s": 300,
+        "distance_m": 949.9999999994302,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 30.000000000275755,
+        "depth_weighted_exposure_m": 31.050000000285404,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "around",
+        "duration_s": 330,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.8187307530988259,
+        "nearest_warning_zone_distance_m": 9.99999999872705
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_connector_pedestrian",
+    "feature_latency_ms": 0.9368999999423977,
+    "candidates": [
+      {
+        "id": "connector",
+        "duration_s": 300,
+        "distance_m": 949.9999999994302,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 30.000000000275755,
+        "depth_weighted_exposure_m": 35.10000000032264,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "around",
+        "duration_s": 330,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.8187307530988259,
+        "nearest_warning_zone_distance_m": 9.99999999872705
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_tiny_intersection_car",
+    "feature_latency_ms": 0.9196999999403488,
+    "candidates": [
+      {
+        "id": "tiny",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.019999999581254424,
+        "depth_weighted_exposure_m": 0.003999999916250885,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "dry",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.14956861922201037,
+        "nearest_warning_zone_distance_m": 95.00000000020883
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_tiny_intersection_motorcycle",
+    "feature_latency_ms": 1.0985999997501494,
+    "candidates": [
+      {
+        "id": "tiny",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.019999999581254424,
+        "depth_weighted_exposure_m": 0.004599999903688517,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "dry",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.14956861922201037,
+        "nearest_warning_zone_distance_m": 95.00000000020883
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_tiny_intersection_pedestrian",
+    "feature_latency_ms": 0.9104000000661472,
+    "candidates": [
+      {
+        "id": "tiny",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.019999999581254424,
+        "depth_weighted_exposure_m": 0.005199999891126151,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "dry",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.14956861922201037,
+        "nearest_warning_zone_distance_m": 95.00000000020883
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_boundary_contact_car",
+    "feature_latency_ms": 0.8680999999342021,
+    "candidates": [
+      {
+        "id": "touch",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "dry",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.1353352832735617,
+        "nearest_warning_zone_distance_m": 99.99999998634908
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_boundary_contact_motorcycle",
+    "feature_latency_ms": 0.8412999995925929,
+    "candidates": [
+      {
+        "id": "touch",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "dry",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.1353352832735617,
+        "nearest_warning_zone_distance_m": 99.99999998634908
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_boundary_contact_pedestrian",
+    "feature_latency_ms": 0.8651999996800441,
+    "candidates": [
+      {
+        "id": "touch",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "dry",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.1353352832735617,
+        "nearest_warning_zone_distance_m": 99.99999998634908
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_no_warning_car",
+    "feature_latency_ms": 0.06899999971210491,
+    "candidates": [
+      {
+        "id": "fast",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "slow",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_no_warning_motorcycle",
+    "feature_latency_ms": 0.056799999583745375,
+    "candidates": [
+      {
+        "id": "fast",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "slow",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_no_warning_pedestrian",
+    "feature_latency_ms": 0.05310000051395036,
+    "candidates": [
+      {
+        "id": "fast",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "slow",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_all_blocked_car",
+    "feature_latency_ms": 0.10120000115421135,
+    "candidates": [
+      {
+        "id": "a",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "b",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_all_blocked_motorcycle",
+    "feature_latency_ms": 0.07490000098187011,
+    "candidates": [
+      {
+        "id": "a",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "b",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_all_blocked_pedestrian",
+    "feature_latency_ms": 0.07159999950090423,
+    "candidates": [
+      {
+        "id": "a",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      },
+      {
+        "id": "b",
+        "duration_s": 340,
+        "distance_m": 1199.999999752461,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.0,
+        "nearest_warning_zone_distance_m": null
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_red_detour_car",
+    "feature_latency_ms": 0.9382000007462921,
+    "candidates": [
+      {
+        "id": "red",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.22313016026924787,
+        "nearest_warning_zone_distance_m": 74.99999997292656
+      },
+      {
+        "id": "valid",
+        "duration_s": 900,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.8025187953631853,
+        "nearest_warning_zone_distance_m": 11.000000161945941
+      },
+      {
+        "id": "farther",
+        "duration_s": 950,
+        "distance_m": 1359.9999994969926,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.16202575040734335,
+        "nearest_warning_zone_distance_m": 91.00000016248572
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_red_detour_motorcycle",
+    "feature_latency_ms": 0.8524999993824167,
+    "candidates": [
+      {
+        "id": "red",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.22313016026924787,
+        "nearest_warning_zone_distance_m": 74.99999997292656
+      },
+      {
+        "id": "valid",
+        "duration_s": 900,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.8025187953631853,
+        "nearest_warning_zone_distance_m": 11.000000161945941
+      },
+      {
+        "id": "farther",
+        "duration_s": 950,
+        "distance_m": 1359.9999994969926,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.16202575040734335,
+        "nearest_warning_zone_distance_m": 91.00000016248572
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_red_detour_pedestrian",
+    "feature_latency_ms": 0.8569000001443783,
+    "candidates": [
+      {
+        "id": "red",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": false,
+        "red_intersects": true,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.22313016026924787,
+        "nearest_warning_zone_distance_m": 74.99999997292656
+      },
+      {
+        "id": "valid",
+        "duration_s": 900,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.8025187953631853,
+        "nearest_warning_zone_distance_m": 11.000000161945941
+      },
+      {
+        "id": "farther",
+        "duration_s": 950,
+        "distance_m": 1359.9999994969926,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.16202575040734335,
+        "nearest_warning_zone_distance_m": 91.00000016248572
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_different_thresholds_car",
+    "feature_latency_ms": 3.0037999986234354,
+    "candidates": [
+      {
+        "id": "absolute_deeper",
+        "duration_s": 300,
+        "distance_m": 1159.9999998070066,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 99.99999999736221,
+        "depth_weighted_exposure_m": 24.999999999340552,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "relative_higher",
+        "duration_s": 325,
+        "distance_m": 1159.9999998076366,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 99.99999999636744,
+        "depth_weighted_exposure_m": 89.9999999967307,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_different_thresholds_motorcycle",
+    "feature_latency_ms": 2.918999998655636,
+    "candidates": [
+      {
+        "id": "absolute_deeper",
+        "duration_s": 300,
+        "distance_m": 1159.9999998070066,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 99.99999999736221,
+        "depth_weighted_exposure_m": 28.749999999241634,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "relative_higher",
+        "duration_s": 325,
+        "distance_m": 1159.9999998076366,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 99.99999999636744,
+        "depth_weighted_exposure_m": 103.49999999624029,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_different_thresholds_pedestrian",
+    "feature_latency_ms": 2.709300000788062,
+    "candidates": [
+      {
+        "id": "absolute_deeper",
+        "duration_s": 300,
+        "distance_m": 1159.9999998070066,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 99.99999999736221,
+        "depth_weighted_exposure_m": 32.499999999142716,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "relative_higher",
+        "duration_s": 325,
+        "distance_m": 1159.9999998076366,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 99.99999999636744,
+        "depth_weighted_exposure_m": 116.99999999574992,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_budget_boundary_car",
+    "feature_latency_ms": 1.9608000002335757,
+    "candidates": [
+      {
+        "id": "wet",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 200.00000001446472,
+        "depth_weighted_exposure_m": 180.00000001301825,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "dry_at_cap",
+        "duration_s": 420,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.1495686192223618,
+        "nearest_warning_zone_distance_m": 95.00000000009135
+      },
+      {
+        "id": "dry_over_cap",
+        "duration_s": 420.001,
+        "distance_m": 1299.999999601368,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.05502322005536737,
+        "nearest_warning_zone_distance_m": 145.00000000094494
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_budget_boundary_motorcycle",
+    "feature_latency_ms": 1.4012999999977183,
+    "candidates": [
+      {
+        "id": "wet",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 200.00000001446472,
+        "depth_weighted_exposure_m": 207.00000001497096,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "dry_at_cap",
+        "duration_s": 420,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.1495686192223618,
+        "nearest_warning_zone_distance_m": 95.00000000009135
+      },
+      {
+        "id": "dry_over_cap",
+        "duration_s": 420.001,
+        "distance_m": 1299.999999601368,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.05502322005536737,
+        "nearest_warning_zone_distance_m": 145.00000000094494
+      }
+    ]
+  },
+  {
+    "case_id": "CONTROL_budget_boundary_pedestrian",
+    "feature_latency_ms": 1.4699000003020046,
+    "candidates": [
+      {
+        "id": "wet",
+        "duration_s": 300,
+        "distance_m": 999.9999999983927,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 200.00000001446472,
+        "depth_weighted_exposure_m": 234.00000001692376,
+        "warning_intersects": true,
+        "clearance_risk": 1.0,
+        "nearest_warning_zone_distance_m": 0.0
+      },
+      {
+        "id": "dry_at_cap",
+        "duration_s": 420,
+        "distance_m": 1199.999999752461,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.1495686192223618,
+        "nearest_warning_zone_distance_m": 95.00000000009135
+      },
+      {
+        "id": "dry_over_cap",
+        "duration_s": 420.001,
+        "distance_m": 1299.999999601368,
+        "hard_safe": true,
+        "red_intersects": false,
+        "warning_exposure_m": 0.0,
+        "depth_weighted_exposure_m": 0.0,
+        "warning_intersects": false,
+        "clearance_risk": 0.05502322005536737,
+        "nearest_warning_zone_distance_m": 145.00000000094494
+      }
+    ]
+  }
+]

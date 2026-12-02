@@ -1,0 +1,33 @@
+{
+  "version": "route_comparison_v2_20261202",
+  "purpose": "Compare ranking decisions on identical candidate geometry, ETA and common full-precision feature extraction.",
+  "methods": ["budget_exposure_v1", "group_minmax_shared_v1", "budget_depth_clearance_v2"],
+  "budget_seconds": 120,
+  "clearance_decay_m": 50,
+  "clearance_penalty_seconds": 30,
+  "vehicle_sensitivity": {"car": 1.0, "motorcycle": 1.15, "pedestrian": 1.3},
+  "minmax_weights": {"exposure": 0.6, "clearance": 0.25, "time": 0.15},
+  "group_reference": "https://github.com/leducanh200528112005-ai/IOT-Nh-m-3/commit/a42aff0417f61e15e26e7f63f7843fc5d5570e4a",
+  "baseline_reference": "Budget120 exposure-then-ETA rule; historical frozen predictions are checked separately.",
+  "group_adaptation": "Same Min-Max score formula, but common full-precision features including connectors for all three methods; no score quantization. Not byte-identical replay of the group's entire routing pipeline.",
+  "historical": {
+    "case_count": 60,
+    "split": "Keep original development/evaluation tags; these cases were already inspected and are not a new holdout.",
+    "eligibility": "Baseline exists, start/end snap <=50m, endpoints not blocked; retain no-route failures.",
+    "geometry": "Use recorded Hanoi route coordinates and ETA; no new service calls.",
+    "amber_metadata": "Original frozen amber masks have no per-zone measured depth. Explicitly assign synthetic depth15/warning10/danger20; do not interpret as field observations."
+  },
+  "controlled": {
+    "center_lon_lat": [105.8, 21.0],
+    "scenarios": ["depth_tradeoff", "cap_small_gain", "dry_clearance", "overlap", "connector", "tiny_intersection", "boundary_contact", "no_warning", "all_blocked", "red_detour", "different_thresholds", "budget_boundary"],
+    "vehicles": ["car", "motorcycle", "pedestrian"],
+    "eta": "Explicit synthetic ETA held equal across vehicle variants to isolate sensitivity; not measured driving/walking durations.",
+    "geometry": "Synthetic corridor geometries anchored in Hanoi, not verified traversable OSM roads.",
+    "independence": "Vehicle variants share geometry and are not independent field samples."
+  },
+  "metrics": ["selected_id", "refusal", "red_intersection", "warning_intersection", "warning_exposure_m", "depth_weighted_exposure_m", "nearest_warning_zone_distance_m", "extra_duration_s_vs_fastest", "budget_exceeded", "decision_latency_ms"],
+  "denominators": "Report cohort and affected subsets separately; zero exposure and no intersection are distinct; never drop a no-route failure from eligible denominator.",
+  "timing": "Feature extraction shared; ranking-only CPU time measured separately, excluding external services, DB, browser and hardware.",
+  "sensitivity": {"cohort": "historical development only", "decay_m": [25, 50, 100], "penalty_seconds": [0, 15, 30, 60], "selection": "Descriptive only; keep default50/30 fixed regardless of results."},
+  "claims": "No universal safety claim, no model retraining, no overwrite of historical paper metrics."
+}

@@ -16,3 +16,7 @@ Repo không cấp giấy phép mới thay cho quyền của các tác giả mã 
 - `demo/points.json` và feeder: kịch bản mô phỏng, không phải bản đồ ngập thực địa.
 
 Danh sách tài nguyên suy luận được đóng gói và checksum nằm trong [runtime-artifacts.json](runtime-artifacts.json). Phạm vi repo nằm trong [PROJECT_SCOPE.json](PROJECT_SCOPE.json). Kho dữ liệu huấn luyện đầy đủ và lịch sử database riêng không nằm trong bản cài đặt.
+
+## Tham chiếu xếp hạng v2
+
+Trọng số độ sâu, khoảng cách và đối chứng Min-Max tham chiếu upstream IOT-Nh-m-3 tại commit `a42aff0417f61e15e26e7f63f7843fc5d5570e4a`. Repo này kết hợp các thành phần đó với giới hạn thời gian Budget120, phép đo đoạn nối/vùng chồng lấn, xử lý tiếp xúc ranh giới và bộ kiểm chứng chung đầu vào. Đối chứng giữ công thức Min-Max nhưng dùng chung trích xuất đặc trưng; không tuyên bố tái chạy nguyên trạng mọi thành phần của upstream.

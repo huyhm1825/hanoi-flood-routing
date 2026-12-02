@@ -4,7 +4,7 @@ import { reverseGeocode } from '../api/routeApi';
 import type { RouteState } from '../hooks/useSafeRoute';
 import { useI18n } from '../i18n';
 import type { LatLng, RouteHistoryItem, RouteOption, SourceSelection, VehicleType } from '../types';
-import { formatCoord, formatDistance, formatDuration, formatTime } from '../utils/format';
+import { formatExposure, formatCoord, formatDistance, formatDuration, formatTime } from '../utils/format';
 import AddressSearch from './AddressSearch';
 import type { PickMode } from './MapView';
 
@@ -299,7 +299,17 @@ export default function RoutePanel(p: Props) {
                         </span>
                         <strong className="route-card-time">{formatDuration(rt.duration_s)}</strong>
                       </div>
-                      {rt.assessment && <div>Trong vùng cảnh báo: {formatDistance(rt.assessment.warning_exposure_m)}</div>}
+                      {rt.assessment && (
+                        <div>
+                          {rt.assessment.warning_exposure_m > 0
+                            ? `Trong vùng cảnh báo: ${formatExposure(rt.assessment.warning_exposure_m)}`
+                            : rt.assessment.warning_intersects
+                              ? 'Chạm ranh giới vùng cảnh báo'
+                              : rt.assessment.nearest_warning_zone_distance_m != null
+                              ? `Cách vùng vàng: ${formatDistance(rt.assessment.nearest_warning_zone_distance_m)}`
+                              : 'Trong vùng cảnh báo: 0 m'}
+                        </div>
+                      )}
                       <div className="route-card-bottom">
                         <span className="route-card-dist">{formatDistance(rt.distance_m)}</span>
                         {idx > 0 && (
@@ -322,11 +332,17 @@ export default function RoutePanel(p: Props) {
           </dl>
           {p.routes?.[selectedIdx]?.assessment && <p className="sub">
             Tuyến đang chọn: đi qua {p.routes[selectedIdx].assessment!.warning_zone_count} vùng cảnh báo,
-            {' '}{formatDistance(p.routes[selectedIdx].assessment!.warning_exposure_m)} trong vùng vàng.
+            {' '}{formatExposure(p.routes[selectedIdx].assessment!.warning_exposure_m)} trong vùng vàng
+            {p.routes[selectedIdx].assessment!.warning_intersects && p.routes[selectedIdx].assessment!.warning_exposure_m === 0
+              ? ' (chạm ranh giới vùng cảnh báo)' : ''}
+            {!p.routes[selectedIdx].assessment!.warning_intersects && p.routes[selectedIdx].assessment!.warning_exposure_m === 0 &&
+            p.routes[selectedIdx].assessment!.nearest_warning_zone_distance_m != null
+              ? ` (cách vùng vàng gần nhất ${formatDistance(p.routes[selectedIdx].assessment!.nearest_warning_zone_distance_m)})`
+              : ''}.
             {r.ranking_policy === 'budget' && typeof r.ranking_parameters?.detour_budget_seconds === 'number'
-              ? ` Ưu tiên ít đi qua vùng cảnh báo, với thời gian tăng thêm tối đa ${r.ranking_parameters.detour_budget_seconds} giây so với tuyến hợp lệ nhanh nhất tìm được.`
+              ? ` Ưu tiên ít rủi ro ngập (theo độ sâu nước, loại xe và khoảng cách tới vùng cảnh báo), với thời gian tăng thêm tối đa ${r.ranking_parameters.detour_budget_seconds} giây so với tuyến hợp lệ nhanh nhất sau khi loại vùng đỏ.`
               : r.ranking_policy === 'fastest' ? ' Ưu tiên tuyến hợp lệ có thời gian ngắn nhất.'
-              : r.ranking_policy === 'min_exposure' ? ' Ưu tiên ít đi qua vùng cảnh báo, không đặt giới hạn đi vòng.'
+              : r.ranking_policy === 'min_exposure' ? ' Ưu tiên ít rủi ro ngập nhất, không đặt giới hạn đi vòng.'
               : r.ranking_policy === 'legacy_ep' ? ' Ưu tiên giảm quãng đường trong vùng cảnh báo; nhóm có thời gian gần nhau được xét khoảng cách tới vùng vàng.'
               : ''}
           </p>}

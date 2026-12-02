@@ -19,5 +19,7 @@ r=request('/api/research/rain/route',{'example_id':'TP','bundle_sha256':examples
 safe=r['routes']['safe']
 assert safe['status']=='ok',safe
 assert safe['ranking_policy']=='budget' and not safe['intersects_observed_flood']
+assert safe['ranking_version']=='budget_depth_clearance_v2'
+assert safe['ranking_parameters']['selection_precision']=='full_precision'
 assert safe['duration_s']<=safe['ranking_parameters']['fastest_admissible_duration_s']+120+1e-6
-print('PASS artifacts, ready, 17 demo points, both research bundles, four exact inference examples, live Budget120 route')
+print('PASS ranking v2, artifacts, ready, 17 demo points, both research bundles, four exact inference examples, live Budget120 route')

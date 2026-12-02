@@ -6,15 +6,17 @@ Dự án phát triển từ [IOT-Nh-m-3](https://github.com/leducanh200528112005
 
 ## Phần định tuyến
 
-Valhalla/OSRM sinh tuyến ứng viên. Backend loại tuyến không hợp lệ hoặc giao vùng đỏ, rồi so ba chính sách: nhanh nhất; ít tiếp xúc vùng vàng nhất; Budget120. Budget120 giới hạn ETA tăng tối đa 120 giây **so với ứng viên hợp lệ nhanh nhất sau lọc đỏ**, rồi ưu tiên ít tiếp xúc vùng vàng. Đây là xếp hạng tập ứng viên, không phải thuật toán mới thay toàn bộ dịch vụ tìm đường hay tối ưu toàn mạng.
+Valhalla/OSRM sinh tuyến ứng viên. Backend loại tuyến không hợp lệ hoặc giao vùng đỏ rồi xếp hạng. Mặc định `budget_depth_clearance_v2` giữ ETA tăng tối đa 120 giây **so với ứng viên hợp lệ nhanh nhất sau lọc đỏ**, ưu tiên không chạm vùng vàng, tiếp xúc có trọng số độ sâu thấp hơn, rồi thời gian có phạt khoảng cách gần vùng cảnh báo. Xếp hạng dùng số thô, chỉ làm tròn khi hiển thị. Đây là lựa chọn trong tập ứng viên, không thay thế engine tìm đường toàn mạng.
 
-Trên cùng 29 ca ảnh hưởng vùng vàng:
+Bộ so sánh chung đầu vào gồm Budget120 cũ, công thức Min-Max tham chiếu upstream và bản kết hợp v2. Trên 29 ca lịch sử có tuyến gốc ảnh hưởng vùng vàng:
 
-| Chính sách | Tiếp xúc trung bình (m) | ETA tăng trung bình (s) | Không qua vàng |
-|---|---:|---:|---:|
-| Nhanh nhất |126.33|0|8/29|
-| Ít tiếp xúc nhất |0.24|93.22|28/29|
-| Budget120 |42.66|23.71|22/29|
+| Phương pháp | Tiếp xúc trung bình (m) | ETA tăng trung bình (s) | Không giao vàng | Vượt 120 s |
+|---|---:|---:|---:|---:|
+| Budget120 cũ |42.658|23.707|22/29|0|
+| Min-Max |0.239|102.426|28/29|8|
+| Kết hợp v2 |42.658|23.707|22/29|0|
+
+V2 chưa cải thiện lựa chọn so với bản cũ trên tập lịch sử này; các tình huống mô phỏng độ sâu khác nhau kiểm tra thêm hành vi chọn tuyến. Các tham số chưa hiệu chuẩn thực địa. Xem [thuật toán và giới hạn](docs/ROUTE_RANKING_V2.md) và [bộ so sánh có thể chạy lại](research_route_comparison/README.md). Bảng frozen cũ thuộc các chính sách trước v2, không tự trở thành kết quả của v2.
 
 ## Kiểm chứng nhanh không cần server
 
@@ -39,7 +41,7 @@ Lần đầu tải thư viện cần Internet và có thể mất vài phút. Sa
 
 | Thành phần | Đã có sau setup |
 |---|---|
-| Bản đồ và tìm đường | 17 điểm mô phỏng ban đầu; Budget120; Valhalla công khai, không cần khóa ORS |
+| Bản đồ và tìm đường | 17 điểm mô phỏng ban đầu; Budget120 kết hợp v2; Valhalla công khai, không cần khóa ORS |
 | Quan trắc mô phỏng | Feeder MQTT tạo dữ liệu theo thời gian, lưu PostgreSQL; có nhãn mô phỏng |
 | AI online | Các joblib mô phỏng đi kèm; không cần train lại |
 | AI ngập mưa `/forecast/rain` | Bundle 10/15/30 phút và 4 ví dụ validation, chạy ngay |
@@ -90,6 +92,6 @@ Khi cần **kiểm thử trên dữ liệu Docker riêng**, có thể đặt `$e
 
 ## Kiểm thử giao diện
 
-Trong thư mục `frontend`, chạy `npm ci` rồi `npm run check` (Node24). Lệnh kiểm tra 12 ca logic, 24 ca component/hook React, TypeScript và build. Không cần chip/Docker/GPS thật cho bộ test frontend. Xem [TESTING.md](frontend/TESTING.md) về phạm vi và giới hạn.
+Trong thư mục `frontend`, chạy `npm ci` rồi `npm run check` (Node24). Lệnh kiểm tra 12 ca logic, 26 ca component/hook React, TypeScript và build. Không cần chip/Docker/GPS thật cho bộ test frontend. Xem [TESTING.md](frontend/TESTING.md) về phạm vi và giới hạn.
 
 Bản này đã sửa việc lỗi tìm địa chỉ bị ẩn, tự tìm lại sau khi chọn, popup mở lại khi phản hồi đến muộn, thao tác xóa lỗi khi storage bị chặn và lịch sử tuyến hỏng. Các test cũng bảo vệ thao tác GPS/đổi chiều/xóa trước callback cũ. Kiểm thử component không thay thế kiểm tra bố cục mobile hoặc phần cứng thật.

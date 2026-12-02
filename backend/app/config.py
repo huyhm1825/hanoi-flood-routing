@@ -31,6 +31,11 @@ class Settings(BaseSettings):
     ors_alternative_share_factor: float = Field(default=0.6, ge=0, le=1)
     route_ranking_policy: Literal["budget", "fastest", "min_exposure", "legacy_ep"] = "budget"
     route_detour_budget_seconds: float = Field(default=120, ge=0, allow_inf_nan=False)
+    route_clearance_decay_m: float = Field(default=50.0, ge=0, allow_inf_nan=False)
+    route_clearance_penalty_seconds: float = Field(default=30.0, ge=0, allow_inf_nan=False)
+    route_vehicle_sensitivity_car: float = Field(default=1.0, gt=0, le=5.0)
+    route_vehicle_sensitivity_motorcycle: float = Field(default=1.15, gt=0, le=5.0)
+    route_vehicle_sensitivity_pedestrian: float = Field(default=1.30, gt=0, le=5.0)
     route_warning_proximity_limit_m: float = Field(default=50, ge=0, allow_inf_nan=False)
     route_warning_proximity_eta_tolerance_s: float = Field(default=60, ge=0, allow_inf_nan=False)
     ors_timeout_seconds: float = Field(default=15, gt=0, le=60)

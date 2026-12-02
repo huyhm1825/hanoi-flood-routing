@@ -81,7 +81,15 @@ export interface RouteOption {
   assessment?: {
     warning_zone_count: number;
     warning_exposure_m: number;
+    warning_intersects?: boolean;
+    depth_weighted_exposure_m?: number;
     nearest_warning_zone_distance_m: number | null;
+    clearance_risk?: number;
+    vehicle_sensitivity?: number;
+    extra_duration_s_vs_fastest?: number;
+    fastest_admissible_duration_s?: number;
+    clearance_penalty_s?: number;
+    effective_time_cost_s?: number;
   };
   route: Feature<LineString>;
   distance_m: number;
@@ -103,7 +111,18 @@ export interface RouteResponse {
   profile: string;
   engine?: string;
   ranking_policy?: string;
-  ranking_parameters?: { detour_budget_seconds?: number | null; reference?: string; fastest_admissible_duration_s?: number | null };
+  ranking_version?: string;
+  ranking_parameters?: {
+    detour_budget_seconds?: number | null;
+    reference?: string;
+    selection_precision?: string;
+    warning_contact_rule?: string;
+    parameters_calibrated?: boolean;
+    fastest_admissible_duration_s?: number | null;
+    clearance_decay_m?: number;
+    clearance_penalty_seconds?: number;
+    vehicle_sensitivity?: number;
+  };
   snap_distances_m: { start: number; end: number };
   warnings: string[];
   steps?: RouteStep[];

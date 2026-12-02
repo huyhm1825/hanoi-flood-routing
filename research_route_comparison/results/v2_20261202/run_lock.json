@@ -1,0 +1,15 @@
+{
+  "protocol_sha256": "4cb79babaf7fa7615dca9a486a29e54f9f3e4e45e08c8caaefb6019da323838b",
+  "source_hashes": {
+    "backend/app/route_ranking.py": "083436e5ff9ce16686496809aac539ee8b92c0a0cfde3773b21db311a0a11426",
+    "backend/app/routing.py": "d8e2d2cb3db44f14a4d5d6eb76f984ab9818d2bcbf80d5884f67746d585cb97d",
+    "research_route_comparison/__init__.py": "b6750e901cd34c0a200dc71304a6572deffb43a9c35f00d8927641db3f96bb85",
+    "research_route_comparison/protocol.json": "4cb79babaf7fa7615dca9a486a29e54f9f3e4e45e08c8caaefb6019da323838b",
+    "research_route_comparison/reference_rankers.py": "c71a352580902669a247be89e813e61c8b17ad406dde65ecb13e05912c40d29a",
+    "research_route_comparison/run.py": "10238a60fe30af2e97fa53ac6935b3b94ac0061edfaad204834c43ad37633dfe",
+    "research_route_comparison/scenarios.py": "7a09eb45925af089417cfa16713fd4b9ed562288fb5bca14affbfab5015fa36a",
+    "research_route_comparison/test_comparison.py": "9f19c17f43c1943b95eb97902a194225efb0b69b6942589a84582b7b6f208e01"
+  },
+  "frozen_manifest_sha256": "977fe4b0474b376ce186424efd867dabc28494c2cd91572d13dcc64512730754",
+  "python": "3.14.2"
+}

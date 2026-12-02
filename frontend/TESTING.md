@@ -17,6 +17,7 @@ npm run check
 | Yêu cầu trả muộn | Xóa/chọn thủ công/đổi chiều/lịch sử/unmount hủy hiệu lực GPS cũ; dùng callback mới; địa chỉ cũ không ghi đè điểm mới |
 | Tìm địa chỉ | Hiện lỗi upstream, không tìm lại sau chọn, bỏ kết quả đến sai thứ tự, ẩn gợi ý cũ trong debounce, giữ đóng sau Escape/click ngoài |
 | Tuyến | Xóa ngăn kết quả cũ khôi phục tuyến/cache; lỗi yêu cầu cũ không ghi đè tuyến mới; chặn tính khi offline; cảnh báo dữ liệu lỗi thời |
+| Hiển thị rủi ro | Tiếp xúc dương nhỏ hơn 1 m không hiển thị thành 0; phân biệt chạm ranh giới; giải thích mốc trần thời gian |
 | Lịch sử | Bỏ bản ghi hỏng, giữ bản ghi hợp lệ và giá trị 0; thao tác xóa vẫn cập nhật giao diện nếu storage không cho xóa |
 | Nghiên cứu | Kiểm hợp đồng replay, dữ liệu thiếu, thứ tự thời gian, ngưỡng và quy tắc làm tròn |
 

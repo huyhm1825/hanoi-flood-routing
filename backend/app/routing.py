@@ -13,7 +13,7 @@ from shapely.geometry import LineString, Point, mapping, shape
 from shapely.ops import unary_union
 
 from app.schemas import RouteRequest
-from app.route_ranking import rank_candidates
+from app.route_ranking import RANKING_VERSIONS, rank_candidates
 
 logger = logging.getLogger(__name__)
 _GEOD = Geod(ellps="WGS84")
@@ -561,10 +561,17 @@ def _finalize_route_response(
         "requested_route_count": limit,
         "returned_route_count": len(routes),
         "ranking_policy": settings.route_ranking_policy,
+        "ranking_version": RANKING_VERSIONS[settings.route_ranking_policy],
         "ranking_parameters": {
             "detour_budget_seconds": settings.route_detour_budget_seconds if settings.route_ranking_policy == "budget" else None,
-            "reference": "fastest_admissible_candidate_in_returned_pool",
+            "reference": "fastest_admissible_candidate_before_display_limit",
+            "selection_precision": "legacy_quantization" if settings.route_ranking_policy == "legacy_ep" else "full_precision",
+            "warning_contact_rule": "intersection_including_boundary_contact",
+            "parameters_calibrated": False,
             "fastest_admissible_duration_s": best["assessment"].get("fastest_admissible_duration_s"),
+            "clearance_decay_m": getattr(settings, "route_clearance_decay_m", 50.0),
+            "clearance_penalty_seconds": getattr(settings, "route_clearance_penalty_seconds", 30.0),
+            "vehicle_sensitivity": _vehicle_sensitivity(vehicle, settings),
             "warning_proximity_limit_m": settings.route_warning_proximity_limit_m,
             "warning_proximity_eta_tolerance_s": settings.route_warning_proximity_eta_tolerance_s,
         },
@@ -599,6 +606,68 @@ def _linear_length_m(geometry) -> float:
     return sum(_linear_length_m(part) for part in getattr(geometry, "geoms", ()))
 
 
+def _vehicle_sensitivity(vehicle: str, settings: Any) -> float:
+    """Return flood-exposure sensitivity multiplier for the requested vehicle."""
+    if vehicle == "pedestrian":
+        return float(getattr(settings, "route_vehicle_sensitivity_pedestrian", 1.30))
+    if vehicle == "motorcycle":
+        return float(getattr(settings, "route_vehicle_sensitivity_motorcycle", 1.15))
+    return float(getattr(settings, "route_vehicle_sensitivity_car", 1.0))
+
+
+def _zone_severity_weight(props: dict, vehicle_factor: float) -> float:
+    """Scale warning zone severity in [0.2, 1.0] * vehicle_factor from station depth."""
+    raw_depth = props.get("water_depth_cm")
+    depth = float(raw_depth) if raw_depth is not None else 10.0
+    warn_thr = float(props.get("warning_threshold_cm") if props.get("warning_threshold_cm") is not None else 10.0)
+    danger_thr = float(props.get("danger_threshold_cm") if props.get("danger_threshold_cm") is not None else 20.0)
+    span = max(danger_thr - warn_thr, 1.0)
+    severity = min(1.0, max(0.2, (depth - warn_thr) / span))
+    return severity * vehicle_factor
+
+
+def _evaluate_warning_risk(
+    checked: LineString,
+    warnings: list[tuple[Any, dict]],
+    metric_zones: list[tuple[Any, Any]],
+    vehicle_factor: float,
+    decay_m: float,
+) -> tuple[float, float, float | None, float, list[dict]]:
+    """Measure unweighted & depth-weighted warning exposure (including connectors) and clearance risk."""
+    hits = [(zone, props) for zone, props in warnings if checked.intersects(zone)]
+    if not hits:
+        clearance = min(
+            (transform(checked, project, interleaved=False).distance(zone) for project, zone in metric_zones),
+            default=None,
+        )
+        clearance_risk = math.exp(-clearance / decay_m) if (clearance is not None and decay_m > 0) else 0.0
+        return 0.0, 0.0, clearance, clearance_risk, []
+
+    exposure = _linear_length_m(checked.intersection(unary_union([zone for zone, _ in hits])))
+    # Charge overlapping warning zones to the highest-severity zone without double-counting.
+    weighted_hits = sorted(
+        ((_zone_severity_weight(props, vehicle_factor), zone) for zone, props in hits),
+        key=lambda item: item[0],
+        reverse=True,
+    )
+    remaining: Any = checked
+    depth_weighted_exposure = 0.0
+    for weight, zone in weighted_hits:
+        seg = remaining.intersection(zone)
+        if not seg.is_empty:
+            depth_weighted_exposure += _linear_length_m(seg) * weight
+            remaining = remaining.difference(zone)
+            if remaining.is_empty:
+                break
+
+    stations = [
+        {key: props[key] for key in ("station_id", "name", "source", "water_depth_cm")}
+        for _, props in hits
+    ]
+    clearance_risk = 1.0 if decay_m > 0 else 0.0
+    return exposure, depth_weighted_exposure, 0.0, clearance_risk, stations
+
+
 def _rank_routes(trips: list[_Trip], request: RouteRequest, current: dict, limit: int, settings: Any) -> list[dict]:
     warnings = [
         (shape(feature["geometry"]), feature["properties"])
@@ -612,49 +681,88 @@ def _rank_routes(trips: list[_Trip], request: RouteRequest, current: dict, limit
         )
         project = Transformer.from_crs("EPSG:4326", local, always_xy=True).transform
         metric_zones.append((project, transform(zone, project, interleaved=False)))
+
+    vehicle = getattr(request, "vehicle", "car")
+    vehicle_factor = _vehicle_sensitivity(vehicle, settings)
+    decay_m = float(getattr(settings, "route_clearance_decay_m", 50.0))
+    clearance_penalty_s = float(getattr(settings, "route_clearance_penalty_seconds", 30.0))
+
     ranked = []
     for line, distance, duration, steps in trips:
+        # Evaluate the full polyline including snapped start/end access connectors.
         checked = LineString([request.start.coordinates(), *line.coords, request.end.coordinates()])
-        hits = [(zone, props) for zone, props in warnings if checked.intersects(zone)]
-        exposure = _linear_length_m(checked.intersection(unary_union([zone for zone, _ in hits]))) if hits else 0
-        stations = [
-            {key: props[key] for key in ("station_id", "name", "source", "water_depth_cm")}
-            for _, props in hits
-        ]
-        clearance = 0.0 if hits else min(
-            (transform(checked, project, interleaved=False).distance(zone) for project, zone in metric_zones),
-            default=None,
+        exposure, dwe, clearance, clearance_risk, stations = _evaluate_warning_risk(
+            checked, warnings, metric_zones, vehicle_factor, decay_m
         )
-        ranked.append((round(exposure, 1), duration, distance, line, steps, stations,
-                       None if clearance is None else round(clearance, 1)))
-    ranked.sort(key=lambda item: item[:3])
-    ordered = []
-    for _, exposure_group in groupby(ranked, key=lambda item: item[0]):
-        group = list(exposure_group)
-        start = 0
-        while start < len(group):
-            # Anchor each window to its fastest remaining route. Pairwise ETA tolerances are not transitive.
-            end = start + 1
-            while end < len(group) and group[end][1] - group[start][1] <= settings.route_warning_proximity_eta_tolerance_s:
-                end += 1
-            window = group[start:end]
-            window.sort(key=lambda item: -min(item[6] or 0.0, settings.route_warning_proximity_limit_m))
-            ordered.extend(window)
-            start = end
+        ranked.append((
+            round(exposure, 1) if settings.route_ranking_policy == "legacy_ep" else exposure,
+            duration,
+            distance,
+            line,
+            steps,
+            stations,
+            clearance,
+            dwe,
+            clearance_risk,
+        ))
+
     policy = settings.route_ranking_policy
     selection_meta = {}
-    if policy != "legacy_ep":
-        candidates = [{"id": f"candidate-{i:06d}", "hard_safe": True,
-                       "warning_exposure_m": t[0], "duration_s": t[1], "distance_m": t[2], "trip": t}
-                      for i, t in enumerate(ranked)]
-        chosen = rank_candidates(candidates, policy, settings.route_detour_budget_seconds)
+    if policy == "legacy_ep":
+        ranked.sort(key=lambda item: item[:3])
+        ordered = []
+        for _, exposure_group in groupby(ranked, key=lambda item: item[0]):
+            group = list(exposure_group)
+            start = 0
+            while start < len(group):
+                # Anchor each window to its fastest remaining route. Pairwise ETA tolerances are not transitive.
+                end = start + 1
+                while end < len(group) and group[end][1] - group[start][1] <= settings.route_warning_proximity_eta_tolerance_s:
+                    end += 1
+                window = group[start:end]
+                window.sort(key=lambda item: -min(item[6] or 0.0, settings.route_warning_proximity_limit_m))
+                ordered.extend(window)
+                start = end
+    else:
+        candidates = [
+            {
+                "id": f"candidate-{i:06d}",
+                "hard_safe": True,
+                "warning_exposure_m": t[0],
+                "warning_intersects": bool(t[5]),
+                "duration_s": t[1],
+                "distance_m": t[2],
+                "depth_weighted_exposure_m": t[7],
+                "clearance_risk": t[8],
+                "trip": t,
+            }
+            for i, t in enumerate(ranked)
+        ]
+        chosen = rank_candidates(
+            candidates,
+            policy,
+            settings.route_detour_budget_seconds,
+            clearance_penalty_s=clearance_penalty_s,
+            vehicle_sensitivity=vehicle_factor,
+        )
         ordered = [c["trip"] for c in chosen]
-        selection_meta = {id(c["trip"]): {k:c[k] for k in
-            ("extra_duration_s_vs_fastest", "fastest_admissible_duration_s")} for c in chosen}
+        selection_meta = {
+            id(c["trip"]): {
+                k: c[k]
+                for k in (
+                    "extra_duration_s_vs_fastest",
+                    "fastest_admissible_duration_s",
+                    "clearance_penalty_s",
+                    "effective_time_cost_s",
+                )
+            }
+            for c in chosen
+        }
+
     routes = []
     seen = []
     for item in ordered:
-        exposure, duration, distance, line, steps, stations, clearance = item
+        exposure, duration, distance, line, steps, stations, clearance, dwe, clearance_risk = item
         if any(line.equals(previous) for previous in seen):
             continue
         seen.append(line)
@@ -666,8 +774,13 @@ def _rank_routes(trips: list[_Trip], request: RouteRequest, current: dict, limit
             "snap_distances_m": _snap_distances(request, line),
             "assessment": {
                 **selection_meta.get(id(item), {}),
-                "warning_zone_count": len(stations), "warning_exposure_m": round(exposure, 1),
+                "warning_zone_count": len(stations),
+                "warning_exposure_m": exposure,
+                "warning_intersects": bool(stations),
+                "depth_weighted_exposure_m": dwe,
                 "nearest_warning_zone_distance_m": clearance,
+                "clearance_risk": clearance_risk,
+                "vehicle_sensitivity": vehicle_factor,
                 "warning_stations": stations,
             },
         })

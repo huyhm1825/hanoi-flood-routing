@@ -23,3 +23,7 @@ infra/mosquitto/config/passwords
 *.egg-info/
 *.pyc
 
+
+# Locked comparison evidence; local reruns remain untracked.
+!research_route_comparison/results/**/*.csv
+research_route_comparison/runs/
