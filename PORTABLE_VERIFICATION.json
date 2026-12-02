@@ -1,36 +1,55 @@
 {
   "status": "passed",
-  "verified_on": "2026-11-30",
-  "tested_application_commit": "4106242e53527b49aa743f81210c70edbab35723",
+  "verified_on": "2026-12-02",
+  "tested_application_commit": "90cabca8c2162ef12ca77a246e2c0497fb73c673",
+  "ranking_version": "budget_depth_clearance_v2",
   "environment": {
     "os": "Windows",
     "python": "3.14.2",
-    "node": "24.19.0",
-    "npm": "11.17.0",
-    "isolation": "new clone, fresh venv, npm ci, separate new Docker project/volumes"
+    "node": "24.x",
+    "isolation": "Fresh local clone of tested application commit, fresh venv, npm ci, separate Docker project and new volumes; final GitHub checkout verified separately."
   },
   "checks": {
     "fresh_setup": true,
     "frontend_unit_tests": 12,
-    "frontend_component_tests": 24,
+    "frontend_component_tests": 26,
     "frontend_build_modules": 115,
     "typescript": "passed",
     "python_dependency_consistency": "pip check passed",
     "backend": {
-      "passed": 179,
-      "skipped": 1,
+      "tests": 193,
       "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": 193,
       "database_tests_enabled": true,
-      "mqtt_publish_test_enabled": false
+      "mqtt_publish_test_enabled": true
     },
-    "runtime": "ready; database ok; MQTT connected; frontend HTTP 200; 17 demo points",
-    "artifacts": "all runtime-artifacts.json checksums match",
-    "models": "both research bundles load; four exact inference examples match",
-    "routing": "live Budget120 avoids observed flood and respects 120-second candidate ETA budget",
+    "research": {
+      "tests": 136,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 2,
+      "passed": 134,
+      "skip_reason": "Historical routing script and full FloodNet v1/v2 training artifacts are not shipped; new comparison tests all pass. Full artifact test is opt-in via RUN_FULL_RESEARCH_ARTIFACT_TESTS=1."
+    },
+    "runtime": "ready; database ok; MQTT connected; frontend HTTP 200; live three-vehicle routes return v2",
+    "browser": "Local clone car route rendered, 17 points displayed, v2 risk/budget explanation visible, zero console errors observed.",
+    "artifacts": "All 15 runtime artifact checksums match; locked comparison sources and artifact hashes match.",
+    "models": "Both bundles load and four exact inference examples match.",
+    "same_seed_points_as_development_copy": 17,
     "frozen_routing": {
       "cases": 60,
       "matching_selections": 180,
       "new_independent_benchmark": false
+    },
+    "three_method_comparison": {
+      "cases": 96,
+      "decisions": 288,
+      "all_non_timing_decision_fields_match": true,
+      "input_hash_matches": true,
+      "sensitivity_matches": true,
+      "new_independent_holdout": false
     }
   },
   "ports": {
@@ -39,22 +58,20 @@
     "db": 5443,
     "mqtt": 1894
   },
-  "previous_acceptance": {
-    "verified_on": "2026-11-29",
-    "tested_application_commit": "c2f0a7ec49caf5fec4206cbeaf35632d611a9286",
-    "repeat_setup": true,
-    "repeat_preserves_credentials": true,
-    "note": "Repeat-setup checks belong to 2026-11-29; not rerun on 2026-11-30."
-  },
   "limitations": [
-    "Verified on this Windows machine; a second physical machine is not yet tested.",
-    "Clean environments may reuse download caches.",
-    "React component tests use jsdom and mocked GPS/APIs; not visual or hardware tests.",
-    "Internet needed for initial dependencies, map tiles, geocoding and external routing.",
-    "No new AI accuracy or field safety evaluation."
+    "Same Windows machine; not a second physical machine.",
+    "Download caches may be reused; venv and database were newly created.",
+    "Two optional historical-artifact tests skipped; not counted as passed.",
+    "No new AI accuracy, hardware GPS/LCD or field safety evaluation.",
+    "Internet required for installation, tiles, geocoding and external routing.",
+    "CPU comparison timings vary; selection/metric parity excludes timing fields."
   ],
   "evidence_sha256": {
-    "clone-ui-setup-20261130.log": "172567195d86b8cb3c12ac7d5bb0a20be7758425af0f8a6a5385ae8e2b03d937",
-    "clone-ui-checks-20261130.log": "34fa0f4396c37896268aabd6282611d93a2c0f6b80af3d85e708fe44434bfec2"
+    "setup.log": "64b66862697ba6388fb13ed8f20b5d058c4af4ab99dbb0d26f3f3174e1e0fbb6",
+    "checks.log": "f2eb163d9644ea2e6eedf4ae7e0845ccd906aa796b08c3cbef3b60c262adbbb7",
+    "research-full.log": "0a48b1b481efb3998a7ab5fbf4b542a2c6d85a677a3a3407e830a2711eb1a205",
+    "frontend.log": "fa90abe62f12454c470cf61eb5e8d01a94d95ba3a7afacd37273060eb5b3c5af",
+    "clone-verification.json": "f758fddfab7fba0327409066e11623074d37c2aa482fec92989600be938875e6",
+    "static-check.json": "031e6145dd085316024a319815045558f562e98938389aad85e7db2d603d9887"
   }
 }

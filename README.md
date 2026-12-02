@@ -66,7 +66,9 @@ Phạm vi ứng dụng hướng tới Hà Nội. Mốc 10 phút chính, 15 so s�
 
 ## Kiểm tra
 
-Trên bản phát triển đã kiểm 57 tests định tuyến/API, build frontend, 104 dự đoán HTTP và 6 tình huống tuyến. Lần kiểm tra clone mới ngày 30/11/2026 trên Windows đạt: 179 test backend đạt (1 test MQTT chủ động chưa bật), 12 test logic + 24 test component frontend đạt, build 115 modules, seed 17 điểm không trùng, model và tuyến Budget120 hoạt động. Chi tiết ở `PORTABLE_VERIFICATION.json`. Các phép thử không chứng minh hệ thống vận hành an toàn ngoài thực địa.
+Lần kiểm tra clone mới ngày **02/12/2026** trên Windows: setup từ đầu thành công; **193 backend** đạt với cả database/MQTT; **134 research** đạt và **2 test artifact lịch sử tùy chọn bị bỏ qua** vì không đóng gói dữ liệu đầy đủ; **12 logic + 26 component frontend** đạt; TypeScript/build 115 modules đạt. Chạy lại bộ ba phương pháp khớp **288/288 quyết định** và mọi trường kết quả ngoài thời gian CPU; đầu vào và lựa chọn kiểm độ nhạy khớp bản khóa. Các model đi kèm, 17 điểm mô phỏng và tuyến v2 hoạt động trên clone. Đã mở web clone để kiểm tuyến ô tô và không thấy lỗi console. Chi tiết ở [PORTABLE_VERIFICATION.json](PORTABLE_VERIFICATION.json) và [điều kiện kiểm artifact nghiên cứu đầy đủ](research_v2/README.md).
+
+Clone mới dùng môi trường Python và Docker riêng trên cùng máy Windows; chưa kiểm máy vật lý thứ hai hoặc phần cứng thật. Không dùng số lượng test để suy ra độ chính xác AI hay an toàn thực địa.
 
 Nguồn mã, dữ liệu và điều kiện sử dụng được ghi tại [PROVENANCE.md](PROVENANCE.md). Kiến trúc và luồng xử lý nằm trong [tài liệu hệ thống](docs/KIEN_TRUC_TONG_QUAN.md).
 
