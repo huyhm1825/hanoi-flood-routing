@@ -1,3 +1,4 @@
+import os
 import numpy as np
 import pytest
 import joblib
@@ -24,6 +25,8 @@ def test_weight_balance_uses_training_labels():
 def test_bad_feature_contract_is_rejected(X):
     with pytest.raises(ValueError):forecast(Constant(0),{'target':'depth'},X)
 
+@pytest.mark.skipif(os.getenv('RUN_FULL_RESEARCH_ARTIFACT_TESTS') != '1',
+                   reason='Set RUN_FULL_RESEARCH_ARTIFACT_TESTS=1 with the full FloodNet v1/v2 training artifacts; not included in the portable distribution')
 def test_saved_model_matches_validation_and_error_cases():
     selection=read(OUT/'models/selection_lock.json');identifier=selection['best_validation_model']
     folder=OUT/'models'/identifier;report=read(folder/'validation.json')
